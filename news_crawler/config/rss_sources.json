@@ -1,0 +1,5 @@
+{
+  "la_nacion": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+  "clarin_politica": "https://www.clarin.com/rss/politica/",
+  "clarin_sociedad": "https://www.clarin.com/rss/sociedad/"
+}

@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/crawler.py
+src/database.py
+src/news_crawler.egg-info/PKG-INFO
+src/news_crawler.egg-info/SOURCES.txt
+src/news_crawler.egg-info/dependency_links.txt
+src/news_crawler.egg-info/entry_points.txt
+src/news_crawler.egg-info/requires.txt
+src/news_crawler.egg-info/top_level.txt

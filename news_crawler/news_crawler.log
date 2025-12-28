@@ -1,0 +1,1175 @@
+2025-12-14 21:23:21,438 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-14 21:23:21,960 - INFO - Found 100 articles from la_nacion
+2025-12-14 21:23:21,960 - INFO - Total articles crawled: 100
+2025-12-14 21:23:21,962 - INFO - Saved 100 articles to data/articles.json
+2025-12-14 21:26:47,268 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-14 21:26:47,857 - INFO - Found 100 articles from la_nacion
+2025-12-14 21:26:47,857 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-14 21:26:47,960 - INFO - Found 10 articles from clarin_politica
+2025-12-14 21:26:47,960 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-14 21:26:48,036 - INFO - Found 10 articles from clarin_sociedad
+2025-12-14 21:26:48,036 - INFO - Total articles crawled: 120
+2025-12-14 21:26:48,039 - INFO - Saved 120 articles to data/articles.json
+2025-12-16 17:41:33,616 - INFO - Connected to PostgreSQL database
+2025-12-16 17:41:33,625 - INFO - Database tables created successfully
+2025-12-16 17:41:33,625 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-16 17:41:36,280 - INFO - Found 100 articles from la_nacion
+2025-12-16 17:41:36,281 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-16 17:41:36,484 - INFO - Found 10 articles from clarin_politica
+2025-12-16 17:41:36,484 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-16 17:41:36,603 - INFO - Found 10 articles from clarin_sociedad
+2025-12-16 17:41:36,603 - INFO - Total articles crawled: 120
+2025-12-16 17:41:36,608 - INFO - Successfully inserted new article: Faustino Oro: el pequeño genio que quiere alcanzar la cima del ajedrez mundial (ID: 1)
+2025-12-16 17:41:36,611 - INFO - Successfully inserted new article: No son las Cataratas de Iguazú: el tesoro natural más salvaje de Misiones (ID: 2)
+2025-12-16 17:41:36,613 - INFO - Successfully inserted new article: Para mayores de 60: estos son los 5 mejores alimentos para cuidar su cerebro y memoria (ID: 3)
+2025-12-16 17:41:36,616 - INFO - Successfully inserted new article: Noticias de Florida hoy, en vivo: el hallazgo de una mujer desaparecida hace 40 años y otras novedades este martes 16 de diciembre (ID: 4)
+2025-12-16 17:41:36,618 - INFO - Successfully inserted new article: Video: una avioneta intentó aterrizar de emergencia y se estrelló contra un depósito (ID: 5)
+2025-12-16 17:41:36,621 - INFO - Successfully inserted new article: Cuándo será el próximo eclipse solar total que llevará al mundo a oscurecerse por seis minutos (ID: 6)
+2025-12-16 17:41:36,623 - INFO - Successfully inserted new article: Video: así fue la chilena que ganó el Premio Puskas como mejor gol y que fue hecha por un argentino (ID: 7)
+2025-12-16 17:41:36,626 - INFO - Successfully inserted new article: Es venezolana, perdió el TPS y fue detenida por el ICE en Florida cuando iba a trabajar: ahora la llevaron a Texas (ID: 8)
+2025-12-16 17:41:36,628 - INFO - Successfully inserted new article: “Hay chicos atrapados por las apuestas”. Crearon un plan para evitar que más adolescentes caigan en el juego online (ID: 9)
+2025-12-16 17:41:36,631 - INFO - Successfully inserted new article: El emotivo tatuaje que Nico Vázquez se hizo en honor a su hermano (ID: 10)
+2025-12-16 17:41:36,633 - INFO - Successfully inserted new article: Un grupo de padres protagonizó una violenta pelea en un partido de fútbol infantil en Lanús (ID: 11)
+2025-12-16 17:41:36,635 - INFO - Successfully inserted new article: ¿Cuánta energía consumen las luces de Navidad y cómo impactan en la factura? (ID: 12)
+2025-12-16 17:41:36,637 - INFO - Successfully inserted new article: Investigan la muerte de un soldado de la custodia de Milei, que fue encontrado con un tiro en la cabeza en la Quinta de Olivos: habría dejado una carta que refuerza la hipótesis de un suicidio (ID: 13)
+2025-12-16 17:41:36,640 - INFO - Successfully inserted new article: A cuánto cotizó el dólar este martes 16 de diciembre (ID: 14)
+2025-12-16 17:41:36,643 - INFO - Successfully inserted new article: Javier Milei, en vivo: las últimas medidas del Gobierno (ID: 15)
+2025-12-16 17:41:36,645 - INFO - Successfully inserted new article: El efecto en los riñones de comer kéfir todos los días (ID: 16)
+2025-12-16 17:41:36,647 - INFO - Successfully inserted new article: Hasta cuándo puede mantenerse la carne en el freezer sin que se pudra (ID: 17)
+2025-12-16 17:41:36,650 - INFO - Successfully inserted new article: Jennifer Aniston lo sumó después de los 50 años y es clave para envejecer con vitalidad: el hábito a tener en cuenta (ID: 18)
+2025-12-16 17:41:36,652 - INFO - Successfully inserted new article: No se acordaba cómo se conocieron pero su trágica historia lo marcó: Pipo Cipolatti y el amor que lo atravesó para siempre (ID: 19)
+2025-12-16 17:41:36,654 - INFO - Successfully inserted new article: Homero Pettinato rompió el silencio sobre los chats explosivos con Sofía Gonet (ID: 20)
+2025-12-16 17:41:36,656 - INFO - Successfully inserted new article: La historia de superación de Alan Lez: de casi ganar La Voz Argentina a actuar en el show de Lali Espósito en Vélez (ID: 21)
+2025-12-16 17:41:36,659 - INFO - Successfully inserted new article: La historia de Keiko, la orca que protagonizó Liberen a Willy, pero no tuvo el final feliz de la película (ID: 22)
+2025-12-16 17:41:36,661 - INFO - Successfully inserted new article: No fue Dibu esta vez: quién ganó el premio The Best a mejor arquero (ID: 23)
+2025-12-16 17:41:36,664 - INFO - Successfully inserted new article: De no creer: la rutina visual de un jugador para activar las neuronas antes del partido que da la vuelta al mundo (ID: 24)
+2025-12-16 17:41:36,666 - INFO - Successfully inserted new article: Acertijo visual: detectá el error en la imagen en tan solo 15 segundos (ID: 25)
+2025-12-16 17:41:36,668 - INFO - Successfully inserted new article: Fergie se reunió con los Black Eyed Peas tras ocho años, emocionó a los fans y revolucionó las redes (ID: 26)
+2025-12-16 17:41:36,670 - INFO - Successfully inserted new article: El drama de Emiliano Pinsón en medio de su tratamiento contra el Parkinson: por qué no puede volver al país (ID: 27)
+2025-12-16 17:41:36,673 - INFO - Successfully inserted new article: Este es el hallazgo arqueológico del año (ID: 28)
+2025-12-16 17:41:36,676 - INFO - Successfully inserted new article: Las fotos íntimas de Julián Álvarez y Emilia Ferrero en la recta final del embarazo (ID: 29)
+2025-12-16 17:41:36,678 - INFO - Successfully inserted new article: Sufrió un terrible accidente cuando era un bebé, los médicos pronosticaron lo peor pero se equivocaron: hoy brilla e ilusiona a todos (ID: 30)
+2025-12-16 17:41:36,681 - INFO - Successfully inserted new article: Fue querido por todos, marcó una era y ahora que se retiró brilla en el Bailando italiano (ID: 31)
+2025-12-16 17:41:36,683 - INFO - Successfully inserted new article: Descubrieron un ser que no está ni vivo ni muerto y aseguran que podría cambiar el mundo (ID: 32)
+2025-12-16 17:41:36,685 - INFO - Successfully inserted new article: Gastón Edul sufrió un accidente doméstico y reveló qué le pasó para que nadie lo repita: “Nunca separen la carne así” (ID: 33)
+2025-12-16 17:41:36,687 - INFO - Successfully inserted new article: El exclusivo destino en los Alpes franceses que eligió Maxi López para una escapada con Daniela Christiansson (ID: 34)
+2025-12-16 17:41:36,689 - INFO - Successfully inserted new article: Huevos rellenos: la receta “alocada” para hacer en Navidad y sorprender a la familia (ID: 35)
+2025-12-16 17:41:36,692 - INFO - Successfully inserted new article: Renunció el titular de la Comisión Nacional de Energía Atómica: el Gobierno ya designó a su reemplazante (ID: 36)
+2025-12-16 17:41:36,695 - INFO - Successfully inserted new article: Qué es de la vida de Cary Elwes, el protagonista de La princesa prometida (ID: 37)
+2025-12-16 17:41:36,697 - INFO - Successfully inserted new article: Jamie Campbell Bower: de su lucha contra las adicciones y un compromiso fallido con Lily Collins al éxito de Stranger Things (ID: 38)
+2025-12-16 17:41:36,699 - INFO - Successfully inserted new article: De Guatemala a Venezuela: la lista de los países latinos con más migrantes deportados de EE.UU. en 2025 (ID: 39)
+2025-12-16 17:41:36,702 - INFO - Successfully inserted new article: De dólar a peso mexicano, hoy: tipo de cambio en vivo este martes 16 de diciembre (ID: 40)
+2025-12-16 17:41:36,704 - INFO - Successfully inserted new article: “Claro que vale la pena el riesgo”. Tras la muerte su segundo elefante, el creador del santuario defiende su obra (ID: 41)
+2025-12-16 17:41:36,706 - INFO - Successfully inserted new article: Condenaron a prisión perpetua a un joven que asesinó a su madre por codicia (ID: 42)
+2025-12-16 17:41:36,709 - INFO - Successfully inserted new article: Ya hay cancelaciones y reprogramaciones: mañana arrancan las medidas de fuerza de los controladores aéreos que afectarán vuelos domésticos e internacionales (ID: 43)
+2025-12-16 17:41:36,711 - INFO - Successfully inserted new article: Avanza el ICE en Florida: es dueño de una empresa de jardinería y lloró cuando los agentes se llevaron a sus empleados (ID: 44)
+2025-12-16 17:41:36,714 - INFO - Successfully inserted new article: “Los números no cierran”: frigoríficos exportadores adelantaron vacaciones y frenaron la faena (ID: 45)
+2025-12-16 17:41:36,716 - INFO - Successfully inserted new article: Cuándo se cobra el aguinaldo de diciembre 2025 (ID: 46)
+2025-12-16 17:41:36,718 - INFO - Successfully inserted new article: Kast propuso la creación de un corredor humanitario para devolver a los migrantes a sus países de origen (ID: 47)
+2025-12-16 17:41:36,720 - INFO - Successfully inserted new article: Los gobernadores peronistas denuncian que Milei los discrimina y articulan una estrategia opositora (ID: 48)
+2025-12-16 17:41:36,722 - INFO - Successfully inserted new article: Jake Paul vs. Anthony Joshua: dónde comprar boletos para la pelea desde US$62 (ID: 49)
+2025-12-16 17:41:36,725 - INFO - Successfully inserted new article: Por culpa de la IA, pronostican que se venderá un 2% menos de smartphones en 2026 (ID: 50)
+2025-12-16 17:41:36,727 - INFO - Successfully inserted new article: ¿El regreso de Estado Islámico? La reaparición de la bandera negra confirma cómo sigue inspirando ataques en el mundo (ID: 51)
+2025-12-16 17:41:36,730 - INFO - Successfully inserted new article: Gasto hormiga: cómo identificarlo, controlarlo y transformar pequeños consumos en mejores decisiones financieras (ID: 52)
+2025-12-16 17:41:36,732 - INFO - Successfully inserted new article: Su madre la hizo trabajar en un burdel a los 12 y a los 15 la entregó a un hombre treinta años mayor: ahora logró una condena ejemplar (ID: 53)
+2025-12-16 17:41:36,734 - INFO - Successfully inserted new article: Cuánto hay que ganar para ser de clase media en Buenos Aires (ID: 54)
+2025-12-16 17:41:36,736 - INFO - Successfully inserted new article: Insólito: le dieron el premio al MVP de la final de polo de Palermo al jugador equivocado y hay revuelo (ID: 55)
+2025-12-16 17:41:36,738 - INFO - Successfully inserted new article: Brasil: una réplica de la Estatua de la Libertad se derrumbó en medio de un temporal con vientos de más de 100 km/h (ID: 56)
+2025-12-16 17:41:36,741 - INFO - Successfully inserted new article: En medio de las negociaciones de paz, Zelensky ratificó que Ucrania no cederá más territorio a Rusia (ID: 57)
+2025-12-16 17:41:36,743 - INFO - Successfully inserted new article: Es uno de los destinos más elegidos por los argentinos y tiene una opción all inclusive sin habitaciones (ID: 58)
+2025-12-16 17:41:36,745 - INFO - Successfully inserted new article: Terremoto político y mediático en Italia: se venden La Repubblica y La Stampa, dos de los principales diarios opositores (ID: 59)
+2025-12-16 17:41:36,748 - INFO - Successfully inserted new article: Estados Unidos lanzó otro ataque en el Pacífico: tres “narcolanchas” destruidas y ocho muertos (ID: 60)
+2025-12-16 17:41:36,750 - INFO - Successfully inserted new article: Cha Cha Cha en el Movistar Arena, una fiesta del humor absurdo e irreverente (ID: 61)
+2025-12-16 17:41:36,752 - INFO - Successfully inserted new article: Reforma laboral: el oficialismo aceleró en el Senado, doblegó al kirchnerismo y apuesta a firmar dictamen este viernes (ID: 62)
+2025-12-16 17:41:36,754 - INFO - Successfully inserted new article: En el tercer trimestre, la economía creció 3,3% interanual, pero tuvo un pobre desempeño en el período (ID: 63)
+2025-12-16 17:41:36,757 - INFO - Successfully inserted new article: Le alquiló una casa a una compañera y terminó desalojándola por no cuidar el jardín como habían pactado (ID: 64)
+2025-12-16 17:41:36,759 - INFO - Successfully inserted new article: Alerta por la “súper gripe” en Reino Unido: una patóloga advirtió que el brote llegará a la Argentina (ID: 65)
+2025-12-16 17:41:36,762 - INFO - Successfully inserted new article: “Héroes invisibles”: el productor argentino que conmovió al presidente del Banco Mundial con su mensaje (ID: 66)
+2025-12-16 17:41:36,764 - INFO - Successfully inserted new article: Cuadernos de las Coimas: las amenazas denunciadas por los empresarios que admitieron los pagos (ID: 67)
+2025-12-16 17:41:36,766 - INFO - Successfully inserted new article: ¿Cómo afecta la reforma laboral a los trabajadores actuales? (ID: 68)
+2025-12-16 17:41:36,769 - INFO - Successfully inserted new article: ¿Cuáles son los principales puntos de la reforma laboral presentada por Milei? (ID: 69)
+2025-12-16 17:41:36,771 - INFO - Successfully inserted new article: Quién es Gloria Cisneros, la maestra rural del Impenetrable chaqueño que puede convertirse en la mejor docente del mundo (ID: 70)
+2025-12-16 17:41:36,773 - INFO - Successfully inserted new article: Reforma laboral: en qué consiste el proyecto de Milei y cómo sigue el debate, este lunes 15 (ID: 71)
+2025-12-16 17:41:36,776 - INFO - Successfully inserted new article: Cambió el pronóstico: cuándo llueve en Buenos Aires, según el SMN (ID: 72)
+2025-12-16 17:41:36,778 - INFO - Successfully inserted new article: Presupuesto 2026: el Gobierno impuso su dictamen con la derogación del financiamiento a la discapacidad y las universidades (ID: 73)
+2025-12-16 17:41:36,781 - INFO - Successfully inserted new article: OpenAI presenta el nuevo ChatGPT Images, con una edición fotográfica más precisa (ID: 74)
+2025-12-16 17:41:36,783 - INFO - Successfully inserted new article: Atentado en Australia: el ataque estuvo inspirado en Estados Islámico e investigan un viaje de los terroristas a Filipinas (ID: 75)
+2025-12-16 17:41:36,785 - INFO - Successfully inserted new article: Abre paso al salmón: Tierra del Fuego aprobó una nueva ley de acuicultura y proyectan inversiones por hasta US$600 millones (ID: 76)
+2025-12-16 17:41:36,787 - INFO - Successfully inserted new article: Ola de frío: hasta cuándo continúa el clima invernal y las bajas temperaturas en Chicago y Nueva York (ID: 77)
+2025-12-16 17:41:36,790 - INFO - Successfully inserted new article: YPF invertirá US$6000 millones en 2026 pese a la baja del precio del petróleo (ID: 78)
+2025-12-16 17:41:36,793 - INFO - Successfully inserted new article: Vélez le renovó el contrato de unos de sus futbolistas, publicó un video de la firma y filtró su sueldo por error (ID: 79)
+2025-12-16 17:41:36,795 - INFO - Successfully inserted new article: Premios The Best 2025, en vivo: la gala de la FIFA en Doha (ID: 80)
+2025-12-16 17:41:36,797 - INFO - Successfully inserted new article: La dolencia “estigmatizante” que afecta más a los hombres que a las mujeres (ID: 81)
+2025-12-16 17:41:36,799 - INFO - Successfully inserted new article: Colesterol: cuáles son los riesgos de tener el LDL alto y cómo controlarse (ID: 82)
+2025-12-16 17:41:36,802 - INFO - Successfully inserted new article: De quién es la plata de Chiqui Tapia (ID: 83)
+2025-12-16 17:41:36,804 - INFO - Successfully inserted new article: Un cardiólogo explicó por qué hay más infartos agudos, como el de Levinton: “No sentirte estable es un factor de riesgo” (ID: 84)
+2025-12-16 17:41:36,806 - INFO - Successfully inserted new article: El único estudio que ayuda a detectar con anticipación el cáncer de pulmón, según especialista (ID: 85)
+2025-12-16 17:41:36,809 - INFO - Successfully inserted new article: Cuánto van a cobrar por visitar la Fontana di Trevi (ID: 86)
+2025-12-16 17:41:36,811 - INFO - Successfully inserted new article: Son hermanas, viven y crean juntas en un depto francés de Balvanera que diseñaron a su medida (ID: 87)
+2025-12-16 17:41:36,814 - INFO - Successfully inserted new article: ACDE llamó a fortalecer el diálogo entre empresarios y trabajadores en un encuentro en la planta de Rigolleau (ID: 88)
+2025-12-16 17:41:36,816 - INFO - Successfully inserted new article: Reacción inicial: subió el dólar y el riesgo país perfora los 600 puntos tras los anuncios (ID: 89)
+2025-12-16 17:41:36,818 - INFO - Successfully inserted new article: Vacunos: oferta moderada y precios con altibajos en el Mercado Agroganadero de Cañuelas (ID: 90)
+2025-12-16 17:41:36,821 - INFO - Successfully inserted new article: Después de la denuncia del Gobierno, Tapia se mostró con Infantino en Qatar (ID: 91)
+2025-12-16 17:41:36,823 - INFO - Successfully inserted new article: Así quedó la tabla de ganadores históricos de FIFA The Best, tras la premiación de Ousmane Dembélé (ID: 92)
+2025-12-16 17:41:36,826 - INFO - Successfully inserted new article: Punta del Este: cuánto cuesta alquilar una casa o un departamento durante este verano (ID: 93)
+2025-12-16 17:41:36,828 - INFO - Successfully inserted new article: El apasionado beso de Ángela Torres y Marcos Giles en vivo que revolucionó las redes e hizo real el shippeo de Margelita (ID: 94)
+2025-12-16 17:41:36,830 - INFO - Successfully inserted new article: Sintonía. Javier Milei se reunió con José Antonio Kast en la Casa Rosada (ID: 95)
+2025-12-16 17:41:36,833 - INFO - Successfully inserted new article: Edenor y Edesur: sorpresa entre los usuarios de luz porque llegan boletas con subas inesperadas (ID: 96)
+2025-12-16 17:41:36,835 - INFO - Successfully inserted new article: Los Ángeles Azules en Argentina: cuándo y dónde tocan y cómo comprar las entradas (ID: 97)
+2025-12-16 17:41:36,837 - INFO - Successfully inserted new article: Rivales de Argentina en el Mundial 2026: a quiénes enfrentará la selección, con días y horarios confirmados (ID: 98)
+2025-12-16 17:41:36,840 - INFO - Successfully inserted new article: Todos los ganadores de los premios FIFA The Best 2025 (ID: 99)
+2025-12-16 17:41:36,842 - INFO - Successfully inserted new article: Se reanudan las indagatorias por las irregularidades en la Agencia de Discapacidad y podrían complicar a Spagnuolo (ID: 100)
+2025-12-16 17:41:36,845 - INFO - Successfully inserted new article: Intiman a la familia de Novelli a presentar un abogado en el caso $LIBRA: habían vaciado una caja de seguridad después del criptoescándalo (ID: 101)
+2025-12-16 17:41:36,847 - INFO - Successfully inserted new article: Argentina denunció en la ONU la “desaparición forzada” del gendarme Nahuel Gallo, detenido ilegalmente en Venezuela (ID: 102)
+2025-12-16 17:41:36,849 - INFO - Successfully inserted new article: Renunció el presidente de la Comisión Nacional de Energía Atómica: lo reemplazará Martín Porro (ID: 103)
+2025-12-16 17:41:36,851 - INFO - Successfully inserted new article: La Corte designó conjueces para definir si reabre una causa de lavado contra Jorge Macri (ID: 104)
+2025-12-16 17:41:36,853 - INFO - Successfully inserted new article: Con firmas de aliados en disidencia, el oficialismo consiguió dictamen del Presupuesto 2026 y buscará aprobarlo este miércoles en Diputados (ID: 105)
+2025-12-16 17:41:36,856 - INFO - Successfully inserted new article: Javier Milei recibió al presidente electo de Chile José Antonio Kast: migrantes, minerales y el nombre de un funcionario clave en las conversaciones (ID: 106)
+2025-12-16 17:41:36,858 - INFO - Successfully inserted new article: El Gobierno apura un tratamiento exprés de la reforma laboral y buscará aprobarla con el Presupuesto (ID: 107)
+2025-12-16 17:41:36,861 - INFO - Successfully inserted new article: La Cámara de Casación confirmó otra condena por lavado de dinero contra Lázaro Báez (ID: 108)
+2025-12-16 17:41:36,863 - INFO - Successfully inserted new article: La Justicia ordenó nuevas medidas sobre la mansión en Pilar y para determinar de quién son los vehículos de lujo que secuestraron (ID: 109)
+2025-12-16 17:41:36,865 - INFO - Successfully inserted new article: Presupuesto 2026, EN VIVO: todo sobre el debate en comisión de Diputados de un proyecto clave para el Gobierno (ID: 110)
+2025-12-16 17:41:36,868 - INFO - Successfully inserted new article: Un año después, el mismo lugar: la foto del bombero donde ahora murió mientras apagaba un incendio (ID: 111)
+2025-12-16 17:41:36,870 - INFO - Successfully inserted new article: Murió Kenya, la última elefanta en cautiverio que tenía la Argentina y había enviado a un santuario en Brasil (ID: 112)
+2025-12-16 17:41:36,872 - INFO - Successfully inserted new article: Tragedia en la Costanera: un joven se metió al agua con cinco chicos y murió ahogado (ID: 113)
+2025-12-16 17:41:36,875 - INFO - Successfully inserted new article: Quién era Matías Di Paolo, el bombero que murió atropellado cuando apagaba un incendio en El Palomar (ID: 114)
+2025-12-16 17:41:36,877 - INFO - Successfully inserted new article: Mar del Plata: un motociclista voló por el aire tras ser atropellado por un auto que cruzó el semáforo en rojo (ID: 115)
+2025-12-16 17:41:36,879 - INFO - Successfully inserted new article: En vacaciones, Genios invita a los chicos a la Escuela de Monstruos (ID: 116)
+2025-12-16 17:41:36,882 - INFO - Successfully inserted new article: Escándalo en Aeroparque: bajaron de un avión a un grupo de turistas borrachos que provocaban disturbios (ID: 117)
+2025-12-16 17:41:36,884 - INFO - Successfully inserted new article: Echaron a la policía que hacía videos hot con el uniforme por comportamiento contrario "a  la ética y el decoro" (ID: 118)
+2025-12-16 17:41:36,886 - INFO - Successfully inserted new article: Logran que la vacuna del Covid de Pfizer no cause daño cardíaco y que la Arvac frene la cepa Frankenstein (ID: 119)
+2025-12-16 17:41:36,888 - INFO - Successfully inserted new article: Tenía $ 17 millones de todo un curso para pagar la fiesta de egresados y no lo hizo: "Tengo problemas con el casino" (ID: 120)
+2025-12-16 17:41:36,888 - INFO - Saved 120 new articles to database, 0 duplicates skipped
+2025-12-16 17:42:50,639 - INFO - Connected to PostgreSQL database
+2025-12-16 17:42:50,639 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-16 17:42:52,573 - INFO - Found 100 articles from la_nacion
+2025-12-16 17:42:52,574 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-16 17:42:52,750 - INFO - Found 10 articles from clarin_politica
+2025-12-16 17:42:52,750 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-16 17:42:52,834 - INFO - Found 10 articles from clarin_sociedad
+2025-12-16 17:42:52,834 - INFO - Total articles crawled: 120
+2025-12-16 17:42:52,836 - INFO - Article already exists in database: Faustino Oro: el pequeño genio que quiere alcanzar la cima del ajedrez mundial
+2025-12-16 17:42:52,836 - INFO - Article already exists in database: No son las Cataratas de Iguazú: el tesoro natural más salvaje de Misiones
+2025-12-16 17:42:52,836 - INFO - Article already exists in database: Para mayores de 60: estos son los 5 mejores alimentos para cuidar su cerebro y memoria
+2025-12-16 17:42:52,836 - INFO - Article already exists in database: Noticias de Florida hoy, en vivo: el hallazgo de una mujer desaparecida hace 40 años y otras novedades este martes 16 de diciembre
+2025-12-16 17:42:52,836 - INFO - Article already exists in database: Video: una avioneta intentó aterrizar de emergencia y se estrelló contra un depósito
+2025-12-16 17:42:52,836 - INFO - Article already exists in database: Cuándo será el próximo eclipse solar total que llevará al mundo a oscurecerse por seis minutos
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: Video: así fue la chilena que ganó el Premio Puskas como mejor gol y que fue hecha por un argentino
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: Es venezolana, perdió el TPS y fue detenida por el ICE en Florida cuando iba a trabajar: ahora la llevaron a Texas
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: “Hay chicos atrapados por las apuestas”. Crearon un plan para evitar que más adolescentes caigan en el juego online
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: El emotivo tatuaje que Nico Vázquez se hizo en honor a su hermano
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: Un grupo de padres protagonizó una violenta pelea en un partido de fútbol infantil en Lanús
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: ¿Cuánta energía consumen las luces de Navidad y cómo impactan en la factura?
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: Investigan la muerte de un soldado de la custodia de Milei, que fue encontrado con un tiro en la cabeza en la Quinta de Olivos: habría dejado una carta que refuerza la hipótesis de un suicidio
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: A cuánto cotizó el dólar este martes 16 de diciembre
+2025-12-16 17:42:52,837 - INFO - Article already exists in database: Javier Milei, en vivo: las últimas medidas del Gobierno
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: El efecto en los riñones de comer kéfir todos los días
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: Hasta cuándo puede mantenerse la carne en el freezer sin que se pudra
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: Jennifer Aniston lo sumó después de los 50 años y es clave para envejecer con vitalidad: el hábito a tener en cuenta
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: No se acordaba cómo se conocieron pero su trágica historia lo marcó: Pipo Cipolatti y el amor que lo atravesó para siempre
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: Homero Pettinato rompió el silencio sobre los chats explosivos con Sofía Gonet
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: La historia de superación de Alan Lez: de casi ganar La Voz Argentina a actuar en el show de Lali Espósito en Vélez
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: La historia de Keiko, la orca que protagonizó Liberen a Willy, pero no tuvo el final feliz de la película
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: No fue Dibu esta vez: quién ganó el premio The Best a mejor arquero
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: De no creer: la rutina visual de un jugador para activar las neuronas antes del partido que da la vuelta al mundo
+2025-12-16 17:42:52,838 - INFO - Article already exists in database: Acertijo visual: detectá el error en la imagen en tan solo 15 segundos
+2025-12-16 17:42:52,839 - INFO - Article already exists in database: Fergie se reunió con los Black Eyed Peas tras ocho años, emocionó a los fans y revolucionó las redes
+2025-12-16 17:42:52,839 - INFO - Article already exists in database: El drama de Emiliano Pinsón en medio de su tratamiento contra el Parkinson: por qué no puede volver al país
+2025-12-16 17:42:52,839 - INFO - Article already exists in database: Este es el hallazgo arqueológico del año
+2025-12-16 17:42:52,839 - INFO - Article already exists in database: Las fotos íntimas de Julián Álvarez y Emilia Ferrero en la recta final del embarazo
+2025-12-16 17:42:52,839 - INFO - Article already exists in database: Sufrió un terrible accidente cuando era un bebé, los médicos pronosticaron lo peor pero se equivocaron: hoy brilla e ilusiona a todos
+2025-12-16 17:42:52,839 - INFO - Article already exists in database: Fue querido por todos, marcó una era y ahora que se retiró brilla en el Bailando italiano
+2025-12-16 17:42:52,839 - INFO - Article already exists in database: Descubrieron un ser que no está ni vivo ni muerto y aseguran que podría cambiar el mundo
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: Gastón Edul sufrió un accidente doméstico y reveló qué le pasó para que nadie lo repita: “Nunca separen la carne así”
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: El exclusivo destino en los Alpes franceses que eligió Maxi López para una escapada con Daniela Christiansson
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: Huevos rellenos: la receta “alocada” para hacer en Navidad y sorprender a la familia
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: Renunció el titular de la Comisión Nacional de Energía Atómica: el Gobierno ya designó a su reemplazante
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: Qué es de la vida de Cary Elwes, el protagonista de La princesa prometida
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: Jamie Campbell Bower: de su lucha contra las adicciones y un compromiso fallido con Lily Collins al éxito de Stranger Things
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: De Guatemala a Venezuela: la lista de los países latinos con más migrantes deportados de EE.UU. en 2025
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: De dólar a peso mexicano, hoy: tipo de cambio en vivo este martes 16 de diciembre
+2025-12-16 17:42:52,840 - INFO - Article already exists in database: “Claro que vale la pena el riesgo”. Tras la muerte su segundo elefante, el creador del santuario defiende su obra
+2025-12-16 17:42:52,841 - INFO - Article already exists in database: Condenaron a prisión perpetua a un joven que asesinó a su madre por codicia
+2025-12-16 17:42:52,841 - INFO - Article already exists in database: Ya hay cancelaciones y reprogramaciones: mañana arrancan las medidas de fuerza de los controladores aéreos que afectarán vuelos domésticos e internacionales
+2025-12-16 17:42:52,841 - INFO - Article already exists in database: Avanza el ICE en Florida: es dueño de una empresa de jardinería y lloró cuando los agentes se llevaron a sus empleados
+2025-12-16 17:42:52,841 - INFO - Article already exists in database: “Los números no cierran”: frigoríficos exportadores adelantaron vacaciones y frenaron la faena
+2025-12-16 17:42:52,841 - INFO - Article already exists in database: Cuándo se cobra el aguinaldo de diciembre 2025
+2025-12-16 17:42:52,841 - INFO - Article already exists in database: Kast propuso la creación de un corredor humanitario para devolver a los migrantes a sus países de origen
+2025-12-16 17:42:52,841 - INFO - Article already exists in database: Los gobernadores peronistas denuncian que Milei los discrimina y articulan una estrategia opositora
+2025-12-16 17:42:52,841 - INFO - Article already exists in database: Jake Paul vs. Anthony Joshua: dónde comprar boletos para la pelea desde US$62
+2025-12-16 17:42:52,842 - INFO - Article already exists in database: Por culpa de la IA, pronostican que se venderá un 2% menos de smartphones en 2026
+2025-12-16 17:42:52,842 - INFO - Article already exists in database: ¿El regreso de Estado Islámico? La reaparición de la bandera negra confirma cómo sigue inspirando ataques en el mundo
+2025-12-16 17:42:52,842 - INFO - Article already exists in database: Gasto hormiga: cómo identificarlo, controlarlo y transformar pequeños consumos en mejores decisiones financieras
+2025-12-16 17:42:52,842 - INFO - Article already exists in database: Su madre la hizo trabajar en un burdel a los 12 y a los 15 la entregó a un hombre treinta años mayor: ahora logró una condena ejemplar
+2025-12-16 17:42:52,842 - INFO - Article already exists in database: Cuánto hay que ganar para ser de clase media en Buenos Aires
+2025-12-16 17:42:52,842 - INFO - Article already exists in database: Insólito: le dieron el premio al MVP de la final de polo de Palermo al jugador equivocado y hay revuelo
+2025-12-16 17:42:52,842 - INFO - Article already exists in database: Brasil: una réplica de la Estatua de la Libertad se derrumbó en medio de un temporal con vientos de más de 100 km/h
+2025-12-16 17:42:52,842 - INFO - Article already exists in database: En medio de las negociaciones de paz, Zelensky ratificó que Ucrania no cederá más territorio a Rusia
+2025-12-16 17:42:52,843 - INFO - Article already exists in database: Es uno de los destinos más elegidos por los argentinos y tiene una opción all inclusive sin habitaciones
+2025-12-16 17:42:52,843 - INFO - Article already exists in database: Terremoto político y mediático en Italia: se venden La Repubblica y La Stampa, dos de los principales diarios opositores
+2025-12-16 17:42:52,843 - INFO - Article already exists in database: Estados Unidos lanzó otro ataque en el Pacífico: tres “narcolanchas” destruidas y ocho muertos
+2025-12-16 17:42:52,843 - INFO - Article already exists in database: Cha Cha Cha en el Movistar Arena, una fiesta del humor absurdo e irreverente
+2025-12-16 17:42:52,843 - INFO - Article already exists in database: Reforma laboral: el oficialismo aceleró en el Senado, doblegó al kirchnerismo y apuesta a firmar dictamen este viernes
+2025-12-16 17:42:52,843 - INFO - Article already exists in database: En el tercer trimestre, la economía creció 3,3% interanual, pero tuvo un pobre desempeño en el período
+2025-12-16 17:42:52,844 - INFO - Article already exists in database: Le alquiló una casa a una compañera y terminó desalojándola por no cuidar el jardín como habían pactado
+2025-12-16 17:42:52,844 - INFO - Article already exists in database: Alerta por la “súper gripe” en Reino Unido: una patóloga advirtió que el brote llegará a la Argentina
+2025-12-16 17:42:52,844 - INFO - Article already exists in database: “Héroes invisibles”: el productor argentino que conmovió al presidente del Banco Mundial con su mensaje
+2025-12-16 17:42:52,844 - INFO - Article already exists in database: Cuadernos de las Coimas: las amenazas denunciadas por los empresarios que admitieron los pagos
+2025-12-16 17:42:52,845 - INFO - Article already exists in database: ¿Cómo afecta la reforma laboral a los trabajadores actuales?
+2025-12-16 17:42:52,845 - INFO - Article already exists in database: ¿Cuáles son los principales puntos de la reforma laboral presentada por Milei?
+2025-12-16 17:42:52,845 - INFO - Article already exists in database: Quién es Gloria Cisneros, la maestra rural del Impenetrable chaqueño que puede convertirse en la mejor docente del mundo
+2025-12-16 17:42:52,845 - INFO - Article already exists in database: Reforma laboral: en qué consiste el proyecto de Milei y cómo sigue el debate, este lunes 15
+2025-12-16 17:42:52,845 - INFO - Article already exists in database: Cambió el pronóstico: cuándo llueve en Buenos Aires, según el SMN
+2025-12-16 17:42:52,846 - INFO - Article already exists in database: Presupuesto 2026: el Gobierno impuso su dictamen con la derogación del financiamiento a la discapacidad y las universidades
+2025-12-16 17:42:52,846 - INFO - Article already exists in database: OpenAI presenta el nuevo ChatGPT Images, con una edición fotográfica más precisa
+2025-12-16 17:42:52,846 - INFO - Article already exists in database: Atentado en Australia: el ataque estuvo inspirado en Estados Islámico e investigan un viaje de los terroristas a Filipinas
+2025-12-16 17:42:52,846 - INFO - Article already exists in database: Abre paso al salmón: Tierra del Fuego aprobó una nueva ley de acuicultura y proyectan inversiones por hasta US$600 millones
+2025-12-16 17:42:52,846 - INFO - Article already exists in database: Ola de frío: hasta cuándo continúa el clima invernal y las bajas temperaturas en Chicago y Nueva York
+2025-12-16 17:42:52,846 - INFO - Article already exists in database: YPF invertirá US$6000 millones en 2026 pese a la baja del precio del petróleo
+2025-12-16 17:42:52,847 - INFO - Article already exists in database: Vélez le renovó el contrato de unos de sus futbolistas, publicó un video de la firma y filtró su sueldo por error
+2025-12-16 17:42:52,847 - INFO - Article already exists in database: Premios The Best 2025, en vivo: la gala de la FIFA en Doha
+2025-12-16 17:42:52,847 - INFO - Article already exists in database: La dolencia “estigmatizante” que afecta más a los hombres que a las mujeres
+2025-12-16 17:42:52,847 - INFO - Article already exists in database: Colesterol: cuáles son los riesgos de tener el LDL alto y cómo controlarse
+2025-12-16 17:42:52,847 - INFO - Article already exists in database: De quién es la plata de Chiqui Tapia
+2025-12-16 17:42:52,847 - INFO - Article already exists in database: Un cardiólogo explicó por qué hay más infartos agudos, como el de Levinton: “No sentirte estable es un factor de riesgo”
+2025-12-16 17:42:52,848 - INFO - Article already exists in database: El único estudio que ayuda a detectar con anticipación el cáncer de pulmón, según especialista
+2025-12-16 17:42:52,848 - INFO - Article already exists in database: Cuánto van a cobrar por visitar la Fontana di Trevi
+2025-12-16 17:42:52,848 - INFO - Article already exists in database: Son hermanas, viven y crean juntas en un depto francés de Balvanera que diseñaron a su medida
+2025-12-16 17:42:52,848 - INFO - Article already exists in database: ACDE llamó a fortalecer el diálogo entre empresarios y trabajadores en un encuentro en la planta de Rigolleau
+2025-12-16 17:42:52,848 - INFO - Article already exists in database: Reacción inicial: subió el dólar y el riesgo país perfora los 600 puntos tras los anuncios
+2025-12-16 17:42:52,848 - INFO - Article already exists in database: Vacunos: oferta moderada y precios con altibajos en el Mercado Agroganadero de Cañuelas
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: Después de la denuncia del Gobierno, Tapia se mostró con Infantino en Qatar
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: Así quedó la tabla de ganadores históricos de FIFA The Best, tras la premiación de Ousmane Dembélé
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: Punta del Este: cuánto cuesta alquilar una casa o un departamento durante este verano
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: El apasionado beso de Ángela Torres y Marcos Giles en vivo que revolucionó las redes e hizo real el shippeo de Margelita
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: Sintonía. Javier Milei se reunió con José Antonio Kast en la Casa Rosada
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: Edenor y Edesur: sorpresa entre los usuarios de luz porque llegan boletas con subas inesperadas
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: Los Ángeles Azules en Argentina: cuándo y dónde tocan y cómo comprar las entradas
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: Rivales de Argentina en el Mundial 2026: a quiénes enfrentará la selección, con días y horarios confirmados
+2025-12-16 17:42:52,849 - INFO - Article already exists in database: Todos los ganadores de los premios FIFA The Best 2025
+2025-12-16 17:42:52,850 - INFO - Article already exists in database: Se reanudan las indagatorias por las irregularidades en la Agencia de Discapacidad y podrían complicar a Spagnuolo
+2025-12-16 17:42:52,850 - INFO - Article already exists in database: Intiman a la familia de Novelli a presentar un abogado en el caso $LIBRA: habían vaciado una caja de seguridad después del criptoescándalo
+2025-12-16 17:42:52,850 - INFO - Article already exists in database: Argentina denunció en la ONU la “desaparición forzada” del gendarme Nahuel Gallo, detenido ilegalmente en Venezuela
+2025-12-16 17:42:52,850 - INFO - Article already exists in database: Renunció el presidente de la Comisión Nacional de Energía Atómica: lo reemplazará Martín Porro
+2025-12-16 17:42:52,850 - INFO - Article already exists in database: La Corte designó conjueces para definir si reabre una causa de lavado contra Jorge Macri
+2025-12-16 17:42:52,851 - INFO - Article already exists in database: Con firmas de aliados en disidencia, el oficialismo consiguió dictamen del Presupuesto 2026 y buscará aprobarlo este miércoles en Diputados
+2025-12-16 17:42:52,851 - INFO - Article already exists in database: Javier Milei recibió al presidente electo de Chile José Antonio Kast: migrantes, minerales y el nombre de un funcionario clave en las conversaciones
+2025-12-16 17:42:52,851 - INFO - Article already exists in database: El Gobierno apura un tratamiento exprés de la reforma laboral y buscará aprobarla con el Presupuesto
+2025-12-16 17:42:52,851 - INFO - Article already exists in database: La Cámara de Casación confirmó otra condena por lavado de dinero contra Lázaro Báez
+2025-12-16 17:42:52,851 - INFO - Article already exists in database: La Justicia ordenó nuevas medidas sobre la mansión en Pilar y para determinar de quién son los vehículos de lujo que secuestraron
+2025-12-16 17:42:52,851 - INFO - Article already exists in database: Presupuesto 2026, EN VIVO: todo sobre el debate en comisión de Diputados de un proyecto clave para el Gobierno
+2025-12-16 17:42:52,851 - INFO - Article already exists in database: Un año después, el mismo lugar: la foto del bombero donde ahora murió mientras apagaba un incendio
+2025-12-16 17:42:52,852 - INFO - Article already exists in database: Murió Kenya, la última elefanta en cautiverio que tenía la Argentina y había enviado a un santuario en Brasil
+2025-12-16 17:42:52,852 - INFO - Article already exists in database: Tragedia en la Costanera: un joven se metió al agua con cinco chicos y murió ahogado
+2025-12-16 17:42:52,852 - INFO - Article already exists in database: Quién era Matías Di Paolo, el bombero que murió atropellado cuando apagaba un incendio en El Palomar
+2025-12-16 17:42:52,852 - INFO - Article already exists in database: Mar del Plata: un motociclista voló por el aire tras ser atropellado por un auto que cruzó el semáforo en rojo
+2025-12-16 17:42:52,852 - INFO - Article already exists in database: En vacaciones, Genios invita a los chicos a la Escuela de Monstruos
+2025-12-16 17:42:52,852 - INFO - Article already exists in database: Escándalo en Aeroparque: bajaron de un avión a un grupo de turistas borrachos que provocaban disturbios
+2025-12-16 17:42:52,852 - INFO - Article already exists in database: Echaron a la policía que hacía videos hot con el uniforme por comportamiento contrario "a  la ética y el decoro"
+2025-12-16 17:42:52,852 - INFO - Article already exists in database: Logran que la vacuna del Covid de Pfizer no cause daño cardíaco y que la Arvac frene la cepa Frankenstein
+2025-12-16 17:42:52,853 - INFO - Article already exists in database: Tenía $ 17 millones de todo un curso para pagar la fiesta de egresados y no lo hizo: "Tengo problemas con el casino"
+2025-12-16 17:42:52,853 - INFO - Saved 0 new articles to database, 120 duplicates skipped
+2025-12-16 17:43:00,308 - INFO - Connected to PostgreSQL database
+2025-12-16 17:43:00,308 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-16 17:43:03,283 - INFO - Found 100 articles from la_nacion
+2025-12-16 17:43:03,283 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-16 17:43:03,359 - INFO - Found 10 articles from clarin_politica
+2025-12-16 17:43:03,359 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-16 17:43:03,450 - INFO - Found 10 articles from clarin_sociedad
+2025-12-16 17:43:03,450 - INFO - Total articles crawled: 120
+2025-12-16 17:43:03,452 - INFO - Saved 120 articles to data/test_articles.json
+2025-12-16 17:43:03,454 - INFO - Article already exists in database: Faustino Oro: el pequeño genio que quiere alcanzar la cima del ajedrez mundial
+2025-12-16 17:43:03,454 - INFO - Article already exists in database: No son las Cataratas de Iguazú: el tesoro natural más salvaje de Misiones
+2025-12-16 17:43:03,454 - INFO - Article already exists in database: Para mayores de 60: estos son los 5 mejores alimentos para cuidar su cerebro y memoria
+2025-12-16 17:43:03,454 - INFO - Article already exists in database: Noticias de Florida hoy, en vivo: el hallazgo de una mujer desaparecida hace 40 años y otras novedades este martes 16 de diciembre
+2025-12-16 17:43:03,455 - INFO - Article already exists in database: Video: una avioneta intentó aterrizar de emergencia y se estrelló contra un depósito
+2025-12-16 17:43:03,455 - INFO - Article already exists in database: Cuándo será el próximo eclipse solar total que llevará al mundo a oscurecerse por seis minutos
+2025-12-16 17:43:03,455 - INFO - Article already exists in database: Video: así fue la chilena que ganó el Premio Puskas como mejor gol y que fue hecha por un argentino
+2025-12-16 17:43:03,455 - INFO - Article already exists in database: Es venezolana, perdió el TPS y fue detenida por el ICE en Florida cuando iba a trabajar: ahora la llevaron a Texas
+2025-12-16 17:43:03,455 - INFO - Article already exists in database: “Hay chicos atrapados por las apuestas”. Crearon un plan para evitar que más adolescentes caigan en el juego online
+2025-12-16 17:43:03,455 - INFO - Article already exists in database: El emotivo tatuaje que Nico Vázquez se hizo en honor a su hermano
+2025-12-16 17:43:03,455 - INFO - Article already exists in database: Un grupo de padres protagonizó una violenta pelea en un partido de fútbol infantil en Lanús
+2025-12-16 17:43:03,456 - INFO - Article already exists in database: ¿Cuánta energía consumen las luces de Navidad y cómo impactan en la factura?
+2025-12-16 17:43:03,456 - INFO - Article already exists in database: Investigan la muerte de un soldado de la custodia de Milei, que fue encontrado con un tiro en la cabeza en la Quinta de Olivos: habría dejado una carta que refuerza la hipótesis de un suicidio
+2025-12-16 17:43:03,456 - INFO - Article already exists in database: A cuánto cotizó el dólar este martes 16 de diciembre
+2025-12-16 17:43:03,456 - INFO - Article already exists in database: Javier Milei, en vivo: las últimas medidas del Gobierno
+2025-12-16 17:43:03,456 - INFO - Article already exists in database: El efecto en los riñones de comer kéfir todos los días
+2025-12-16 17:43:03,456 - INFO - Article already exists in database: Hasta cuándo puede mantenerse la carne en el freezer sin que se pudra
+2025-12-16 17:43:03,456 - INFO - Article already exists in database: Jennifer Aniston lo sumó después de los 50 años y es clave para envejecer con vitalidad: el hábito a tener en cuenta
+2025-12-16 17:43:03,457 - INFO - Article already exists in database: No se acordaba cómo se conocieron pero su trágica historia lo marcó: Pipo Cipolatti y el amor que lo atravesó para siempre
+2025-12-16 17:43:03,457 - INFO - Article already exists in database: Homero Pettinato rompió el silencio sobre los chats explosivos con Sofía Gonet
+2025-12-16 17:43:03,457 - INFO - Article already exists in database: La historia de superación de Alan Lez: de casi ganar La Voz Argentina a actuar en el show de Lali Espósito en Vélez
+2025-12-16 17:43:03,457 - INFO - Article already exists in database: La historia de Keiko, la orca que protagonizó Liberen a Willy, pero no tuvo el final feliz de la película
+2025-12-16 17:43:03,457 - INFO - Article already exists in database: No fue Dibu esta vez: quién ganó el premio The Best a mejor arquero
+2025-12-16 17:43:03,457 - INFO - Article already exists in database: De no creer: la rutina visual de un jugador para activar las neuronas antes del partido que da la vuelta al mundo
+2025-12-16 17:43:03,457 - INFO - Article already exists in database: Acertijo visual: detectá el error en la imagen en tan solo 15 segundos
+2025-12-16 17:43:03,457 - INFO - Article already exists in database: Fergie se reunió con los Black Eyed Peas tras ocho años, emocionó a los fans y revolucionó las redes
+2025-12-16 17:43:03,458 - INFO - Article already exists in database: El drama de Emiliano Pinsón en medio de su tratamiento contra el Parkinson: por qué no puede volver al país
+2025-12-16 17:43:03,458 - INFO - Article already exists in database: Este es el hallazgo arqueológico del año
+2025-12-16 17:43:03,458 - INFO - Article already exists in database: Las fotos íntimas de Julián Álvarez y Emilia Ferrero en la recta final del embarazo
+2025-12-16 17:43:03,458 - INFO - Article already exists in database: Sufrió un terrible accidente cuando era un bebé, los médicos pronosticaron lo peor pero se equivocaron: hoy brilla e ilusiona a todos
+2025-12-16 17:43:03,458 - INFO - Article already exists in database: Fue querido por todos, marcó una era y ahora que se retiró brilla en el Bailando italiano
+2025-12-16 17:43:03,458 - INFO - Article already exists in database: Descubrieron un ser que no está ni vivo ni muerto y aseguran que podría cambiar el mundo
+2025-12-16 17:43:03,458 - INFO - Article already exists in database: Gastón Edul sufrió un accidente doméstico y reveló qué le pasó para que nadie lo repita: “Nunca separen la carne así”
+2025-12-16 17:43:03,459 - INFO - Article already exists in database: El exclusivo destino en los Alpes franceses que eligió Maxi López para una escapada con Daniela Christiansson
+2025-12-16 17:43:03,459 - INFO - Article already exists in database: Huevos rellenos: la receta “alocada” para hacer en Navidad y sorprender a la familia
+2025-12-16 17:43:03,459 - INFO - Article already exists in database: Renunció el titular de la Comisión Nacional de Energía Atómica: el Gobierno ya designó a su reemplazante
+2025-12-16 17:43:03,459 - INFO - Article already exists in database: Qué es de la vida de Cary Elwes, el protagonista de La princesa prometida
+2025-12-16 17:43:03,459 - INFO - Article already exists in database: Jamie Campbell Bower: de su lucha contra las adicciones y un compromiso fallido con Lily Collins al éxito de Stranger Things
+2025-12-16 17:43:03,459 - INFO - Article already exists in database: De Guatemala a Venezuela: la lista de los países latinos con más migrantes deportados de EE.UU. en 2025
+2025-12-16 17:43:03,459 - INFO - Article already exists in database: De dólar a peso mexicano, hoy: tipo de cambio en vivo este martes 16 de diciembre
+2025-12-16 17:43:03,460 - INFO - Article already exists in database: “Claro que vale la pena el riesgo”. Tras la muerte su segundo elefante, el creador del santuario defiende su obra
+2025-12-16 17:43:03,460 - INFO - Article already exists in database: Condenaron a prisión perpetua a un joven que asesinó a su madre por codicia
+2025-12-16 17:43:03,460 - INFO - Article already exists in database: Ya hay cancelaciones y reprogramaciones: mañana arrancan las medidas de fuerza de los controladores aéreos que afectarán vuelos domésticos e internacionales
+2025-12-16 17:43:03,460 - INFO - Article already exists in database: Avanza el ICE en Florida: es dueño de una empresa de jardinería y lloró cuando los agentes se llevaron a sus empleados
+2025-12-16 17:43:03,460 - INFO - Article already exists in database: “Los números no cierran”: frigoríficos exportadores adelantaron vacaciones y frenaron la faena
+2025-12-16 17:43:03,460 - INFO - Article already exists in database: Cuándo se cobra el aguinaldo de diciembre 2025
+2025-12-16 17:43:03,460 - INFO - Article already exists in database: Kast propuso la creación de un corredor humanitario para devolver a los migrantes a sus países de origen
+2025-12-16 17:43:03,461 - INFO - Article already exists in database: Los gobernadores peronistas denuncian que Milei los discrimina y articulan una estrategia opositora
+2025-12-16 17:43:03,461 - INFO - Article already exists in database: Jake Paul vs. Anthony Joshua: dónde comprar boletos para la pelea desde US$62
+2025-12-16 17:43:03,462 - INFO - Article already exists in database: Por culpa de la IA, pronostican que se venderá un 2% menos de smartphones en 2026
+2025-12-16 17:43:03,462 - INFO - Article already exists in database: ¿El regreso de Estado Islámico? La reaparición de la bandera negra confirma cómo sigue inspirando ataques en el mundo
+2025-12-16 17:43:03,462 - INFO - Article already exists in database: Gasto hormiga: cómo identificarlo, controlarlo y transformar pequeños consumos en mejores decisiones financieras
+2025-12-16 17:43:03,462 - INFO - Article already exists in database: Su madre la hizo trabajar en un burdel a los 12 y a los 15 la entregó a un hombre treinta años mayor: ahora logró una condena ejemplar
+2025-12-16 17:43:03,462 - INFO - Article already exists in database: Cuánto hay que ganar para ser de clase media en Buenos Aires
+2025-12-16 17:43:03,463 - INFO - Article already exists in database: Insólito: le dieron el premio al MVP de la final de polo de Palermo al jugador equivocado y hay revuelo
+2025-12-16 17:43:03,463 - INFO - Article already exists in database: Brasil: una réplica de la Estatua de la Libertad se derrumbó en medio de un temporal con vientos de más de 100 km/h
+2025-12-16 17:43:03,463 - INFO - Article already exists in database: En medio de las negociaciones de paz, Zelensky ratificó que Ucrania no cederá más territorio a Rusia
+2025-12-16 17:43:03,463 - INFO - Article already exists in database: Es uno de los destinos más elegidos por los argentinos y tiene una opción all inclusive sin habitaciones
+2025-12-16 17:43:03,463 - INFO - Article already exists in database: Terremoto político y mediático en Italia: se venden La Repubblica y La Stampa, dos de los principales diarios opositores
+2025-12-16 17:43:03,463 - INFO - Article already exists in database: Estados Unidos lanzó otro ataque en el Pacífico: tres “narcolanchas” destruidas y ocho muertos
+2025-12-16 17:43:03,463 - INFO - Article already exists in database: Cha Cha Cha en el Movistar Arena, una fiesta del humor absurdo e irreverente
+2025-12-16 17:43:03,463 - INFO - Article already exists in database: Reforma laboral: el oficialismo aceleró en el Senado, doblegó al kirchnerismo y apuesta a firmar dictamen este viernes
+2025-12-16 17:43:03,464 - INFO - Article already exists in database: En el tercer trimestre, la economía creció 3,3% interanual, pero tuvo un pobre desempeño en el período
+2025-12-16 17:43:03,464 - INFO - Article already exists in database: Le alquiló una casa a una compañera y terminó desalojándola por no cuidar el jardín como habían pactado
+2025-12-16 17:43:03,464 - INFO - Article already exists in database: Alerta por la “súper gripe” en Reino Unido: una patóloga advirtió que el brote llegará a la Argentina
+2025-12-16 17:43:03,464 - INFO - Article already exists in database: “Héroes invisibles”: el productor argentino que conmovió al presidente del Banco Mundial con su mensaje
+2025-12-16 17:43:03,464 - INFO - Article already exists in database: Cuadernos de las Coimas: las amenazas denunciadas por los empresarios que admitieron los pagos
+2025-12-16 17:43:03,464 - INFO - Article already exists in database: ¿Cómo afecta la reforma laboral a los trabajadores actuales?
+2025-12-16 17:43:03,464 - INFO - Article already exists in database: ¿Cuáles son los principales puntos de la reforma laboral presentada por Milei?
+2025-12-16 17:43:03,464 - INFO - Article already exists in database: Quién es Gloria Cisneros, la maestra rural del Impenetrable chaqueño que puede convertirse en la mejor docente del mundo
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: Reforma laboral: en qué consiste el proyecto de Milei y cómo sigue el debate, este lunes 15
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: Cambió el pronóstico: cuándo llueve en Buenos Aires, según el SMN
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: Presupuesto 2026: el Gobierno impuso su dictamen con la derogación del financiamiento a la discapacidad y las universidades
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: OpenAI presenta el nuevo ChatGPT Images, con una edición fotográfica más precisa
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: Atentado en Australia: el ataque estuvo inspirado en Estados Islámico e investigan un viaje de los terroristas a Filipinas
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: Abre paso al salmón: Tierra del Fuego aprobó una nueva ley de acuicultura y proyectan inversiones por hasta US$600 millones
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: Ola de frío: hasta cuándo continúa el clima invernal y las bajas temperaturas en Chicago y Nueva York
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: YPF invertirá US$6000 millones en 2026 pese a la baja del precio del petróleo
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: Vélez le renovó el contrato de unos de sus futbolistas, publicó un video de la firma y filtró su sueldo por error
+2025-12-16 17:43:03,465 - INFO - Article already exists in database: Premios The Best 2025, en vivo: la gala de la FIFA en Doha
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: La dolencia “estigmatizante” que afecta más a los hombres que a las mujeres
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: Colesterol: cuáles son los riesgos de tener el LDL alto y cómo controlarse
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: De quién es la plata de Chiqui Tapia
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: Un cardiólogo explicó por qué hay más infartos agudos, como el de Levinton: “No sentirte estable es un factor de riesgo”
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: El único estudio que ayuda a detectar con anticipación el cáncer de pulmón, según especialista
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: Cuánto van a cobrar por visitar la Fontana di Trevi
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: Son hermanas, viven y crean juntas en un depto francés de Balvanera que diseñaron a su medida
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: ACDE llamó a fortalecer el diálogo entre empresarios y trabajadores en un encuentro en la planta de Rigolleau
+2025-12-16 17:43:03,466 - INFO - Article already exists in database: Reacción inicial: subió el dólar y el riesgo país perfora los 600 puntos tras los anuncios
+2025-12-16 17:43:03,467 - INFO - Article already exists in database: Vacunos: oferta moderada y precios con altibajos en el Mercado Agroganadero de Cañuelas
+2025-12-16 17:43:03,467 - INFO - Article already exists in database: Después de la denuncia del Gobierno, Tapia se mostró con Infantino en Qatar
+2025-12-16 17:43:03,467 - INFO - Article already exists in database: Así quedó la tabla de ganadores históricos de FIFA The Best, tras la premiación de Ousmane Dembélé
+2025-12-16 17:43:03,467 - INFO - Article already exists in database: Punta del Este: cuánto cuesta alquilar una casa o un departamento durante este verano
+2025-12-16 17:43:03,467 - INFO - Article already exists in database: El apasionado beso de Ángela Torres y Marcos Giles en vivo que revolucionó las redes e hizo real el shippeo de Margelita
+2025-12-16 17:43:03,467 - INFO - Article already exists in database: Sintonía. Javier Milei se reunió con José Antonio Kast en la Casa Rosada
+2025-12-16 17:43:03,467 - INFO - Article already exists in database: Edenor y Edesur: sorpresa entre los usuarios de luz porque llegan boletas con subas inesperadas
+2025-12-16 17:43:03,467 - INFO - Article already exists in database: Los Ángeles Azules en Argentina: cuándo y dónde tocan y cómo comprar las entradas
+2025-12-16 17:43:03,468 - INFO - Article already exists in database: Rivales de Argentina en el Mundial 2026: a quiénes enfrentará la selección, con días y horarios confirmados
+2025-12-16 17:43:03,468 - INFO - Article already exists in database: Todos los ganadores de los premios FIFA The Best 2025
+2025-12-16 17:43:03,468 - INFO - Article already exists in database: Se reanudan las indagatorias por las irregularidades en la Agencia de Discapacidad y podrían complicar a Spagnuolo
+2025-12-16 17:43:03,468 - INFO - Article already exists in database: Intiman a la familia de Novelli a presentar un abogado en el caso $LIBRA: habían vaciado una caja de seguridad después del criptoescándalo
+2025-12-16 17:43:03,468 - INFO - Article already exists in database: Argentina denunció en la ONU la “desaparición forzada” del gendarme Nahuel Gallo, detenido ilegalmente en Venezuela
+2025-12-16 17:43:03,468 - INFO - Article already exists in database: Renunció el presidente de la Comisión Nacional de Energía Atómica: lo reemplazará Martín Porro
+2025-12-16 17:43:03,468 - INFO - Article already exists in database: La Corte designó conjueces para definir si reabre una causa de lavado contra Jorge Macri
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: Con firmas de aliados en disidencia, el oficialismo consiguió dictamen del Presupuesto 2026 y buscará aprobarlo este miércoles en Diputados
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: Javier Milei recibió al presidente electo de Chile José Antonio Kast: migrantes, minerales y el nombre de un funcionario clave en las conversaciones
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: El Gobierno apura un tratamiento exprés de la reforma laboral y buscará aprobarla con el Presupuesto
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: La Cámara de Casación confirmó otra condena por lavado de dinero contra Lázaro Báez
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: La Justicia ordenó nuevas medidas sobre la mansión en Pilar y para determinar de quién son los vehículos de lujo que secuestraron
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: Presupuesto 2026, EN VIVO: todo sobre el debate en comisión de Diputados de un proyecto clave para el Gobierno
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: Un año después, el mismo lugar: la foto del bombero donde ahora murió mientras apagaba un incendio
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: Murió Kenya, la última elefanta en cautiverio que tenía la Argentina y había enviado a un santuario en Brasil
+2025-12-16 17:43:03,469 - INFO - Article already exists in database: Tragedia en la Costanera: un joven se metió al agua con cinco chicos y murió ahogado
+2025-12-16 17:43:03,470 - INFO - Article already exists in database: Quién era Matías Di Paolo, el bombero que murió atropellado cuando apagaba un incendio en El Palomar
+2025-12-16 17:43:03,470 - INFO - Article already exists in database: Mar del Plata: un motociclista voló por el aire tras ser atropellado por un auto que cruzó el semáforo en rojo
+2025-12-16 17:43:03,470 - INFO - Article already exists in database: En vacaciones, Genios invita a los chicos a la Escuela de Monstruos
+2025-12-16 17:43:03,470 - INFO - Article already exists in database: Escándalo en Aeroparque: bajaron de un avión a un grupo de turistas borrachos que provocaban disturbios
+2025-12-16 17:43:03,470 - INFO - Article already exists in database: Echaron a la policía que hacía videos hot con el uniforme por comportamiento contrario "a  la ética y el decoro"
+2025-12-16 17:43:03,470 - INFO - Article already exists in database: Logran que la vacuna del Covid de Pfizer no cause daño cardíaco y que la Arvac frene la cepa Frankenstein
+2025-12-16 17:43:03,470 - INFO - Article already exists in database: Tenía $ 17 millones de todo un curso para pagar la fiesta de egresados y no lo hizo: "Tengo problemas con el casino"
+2025-12-16 17:43:03,470 - INFO - Saved 0 new articles to database, 120 duplicates skipped
+2025-12-16 17:46:46,242 - INFO - Connected to PostgreSQL database
+2025-12-16 17:46:46,242 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-16 17:46:48,426 - INFO - Found 100 articles from la_nacion
+2025-12-16 17:46:48,426 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-16 17:46:48,526 - INFO - Found 10 articles from clarin_politica
+2025-12-16 17:46:48,527 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-16 17:46:48,616 - INFO - Found 10 articles from clarin_sociedad
+2025-12-16 17:46:48,617 - INFO - Total articles crawled: 120
+2025-12-16 17:46:48,619 - INFO - Article already exists in database: Faustino Oro: el pequeño genio que quiere alcanzar la cima del ajedrez mundial
+2025-12-16 17:46:48,623 - INFO - Successfully inserted new article: Cinco mejores frutas para reducir el hígado graso de forma natural (ID: 121)
+2025-12-16 17:46:48,623 - INFO - Article already exists in database: A cuánto cotizó el dólar este martes 16 de diciembre
+2025-12-16 17:46:48,624 - INFO - Article already exists in database: Alerta por la “súper gripe” en Reino Unido: una patóloga advirtió que el brote llegará a la Argentina
+2025-12-16 17:46:48,624 - INFO - Article already exists in database: De quién es la plata de Chiqui Tapia
+2025-12-16 17:46:48,624 - INFO - Article already exists in database: Un cardiólogo explicó por qué hay más infartos agudos, como el de Levinton: “No sentirte estable es un factor de riesgo”
+2025-12-16 17:46:48,624 - INFO - Article already exists in database: El único estudio que ayuda a detectar con anticipación el cáncer de pulmón, según especialista
+2025-12-16 17:46:48,624 - INFO - Article already exists in database: Cambió el pronóstico: cuándo llueve en Buenos Aires, según el SMN
+2025-12-16 17:46:48,624 - INFO - Article already exists in database: Reforma laboral: en qué consiste el proyecto de Milei y cómo sigue el debate, este lunes 15
+2025-12-16 17:46:48,624 - INFO - Article already exists in database: ¿Cuáles son los principales puntos de la reforma laboral presentada por Milei?
+2025-12-16 17:46:48,627 - INFO - Successfully inserted new article: ¿Cuál es el precio de alquiler de una casa de verano por día a menos de 50km de Caba? (ID: 122)
+2025-12-16 17:46:48,627 - INFO - Article already exists in database: No son las Cataratas de Iguazú: el tesoro natural más salvaje de Misiones
+2025-12-16 17:46:48,627 - INFO - Article already exists in database: Para mayores de 60: estos son los 5 mejores alimentos para cuidar su cerebro y memoria
+2025-12-16 17:46:48,627 - INFO - Article already exists in database: Noticias de Florida hoy, en vivo: el hallazgo de una mujer desaparecida hace 40 años y otras novedades este martes 16 de diciembre
+2025-12-16 17:46:48,627 - INFO - Article already exists in database: Video: una avioneta intentó aterrizar de emergencia y se estrelló contra un depósito
+2025-12-16 17:46:48,627 - INFO - Article already exists in database: Cuándo será el próximo eclipse solar total que llevará al mundo a oscurecerse por seis minutos
+2025-12-16 17:46:48,627 - INFO - Article already exists in database: Video: así fue la chilena que ganó el Premio Puskas como mejor gol y que fue hecha por un argentino
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: Es venezolana, perdió el TPS y fue detenida por el ICE en Florida cuando iba a trabajar: ahora la llevaron a Texas
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: “Hay chicos atrapados por las apuestas”. Crearon un plan para evitar que más adolescentes caigan en el juego online
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: El emotivo tatuaje que Nico Vázquez se hizo en honor a su hermano
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: Un grupo de padres protagonizó una violenta pelea en un partido de fútbol infantil en Lanús
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: ¿Cuánta energía consumen las luces de Navidad y cómo impactan en la factura?
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: Investigan la muerte de un soldado de la custodia de Milei, que fue encontrado con un tiro en la cabeza en la Quinta de Olivos: habría dejado una carta que refuerza la hipótesis de un suicidio
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: Javier Milei, en vivo: las últimas medidas del Gobierno
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: El efecto en los riñones de comer kéfir todos los días
+2025-12-16 17:46:48,628 - INFO - Article already exists in database: Hasta cuándo puede mantenerse la carne en el freezer sin que se pudra
+2025-12-16 17:46:48,629 - INFO - Article already exists in database: Jennifer Aniston lo sumó después de los 50 años y es clave para envejecer con vitalidad: el hábito a tener en cuenta
+2025-12-16 17:46:48,629 - INFO - Article already exists in database: No se acordaba cómo se conocieron pero su trágica historia lo marcó: Pipo Cipolatti y el amor que lo atravesó para siempre
+2025-12-16 17:46:48,629 - INFO - Article already exists in database: Homero Pettinato rompió el silencio sobre los chats explosivos con Sofía Gonet
+2025-12-16 17:46:48,629 - INFO - Article already exists in database: La historia de superación de Alan Lez: de casi ganar La Voz Argentina a actuar en el show de Lali Espósito en Vélez
+2025-12-16 17:46:48,629 - INFO - Article already exists in database: La historia de Keiko, la orca que protagonizó Liberen a Willy, pero no tuvo el final feliz de la película
+2025-12-16 17:46:48,629 - INFO - Article already exists in database: No fue Dibu esta vez: quién ganó el premio The Best a mejor arquero
+2025-12-16 17:46:48,629 - INFO - Article already exists in database: De no creer: la rutina visual de un jugador para activar las neuronas antes del partido que da la vuelta al mundo
+2025-12-16 17:46:48,629 - INFO - Article already exists in database: Acertijo visual: detectá el error en la imagen en tan solo 15 segundos
+2025-12-16 17:46:48,630 - INFO - Article already exists in database: Fergie se reunió con los Black Eyed Peas tras ocho años, emocionó a los fans y revolucionó las redes
+2025-12-16 17:46:48,630 - INFO - Article already exists in database: El drama de Emiliano Pinsón en medio de su tratamiento contra el Parkinson: por qué no puede volver al país
+2025-12-16 17:46:48,630 - INFO - Article already exists in database: Este es el hallazgo arqueológico del año
+2025-12-16 17:46:48,630 - INFO - Article already exists in database: Las fotos íntimas de Julián Álvarez y Emilia Ferrero en la recta final del embarazo
+2025-12-16 17:46:48,630 - INFO - Article already exists in database: Sufrió un terrible accidente cuando era un bebé, los médicos pronosticaron lo peor pero se equivocaron: hoy brilla e ilusiona a todos
+2025-12-16 17:46:48,630 - INFO - Article already exists in database: Fue querido por todos, marcó una era y ahora que se retiró brilla en el Bailando italiano
+2025-12-16 17:46:48,630 - INFO - Article already exists in database: Descubrieron un ser que no está ni vivo ni muerto y aseguran que podría cambiar el mundo
+2025-12-16 17:46:48,630 - INFO - Article already exists in database: Gastón Edul sufrió un accidente doméstico y reveló qué le pasó para que nadie lo repita: “Nunca separen la carne así”
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: El exclusivo destino en los Alpes franceses que eligió Maxi López para una escapada con Daniela Christiansson
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: Huevos rellenos: la receta “alocada” para hacer en Navidad y sorprender a la familia
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: Renunció el titular de la Comisión Nacional de Energía Atómica: el Gobierno ya designó a su reemplazante
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: Qué es de la vida de Cary Elwes, el protagonista de La princesa prometida
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: Jamie Campbell Bower: de su lucha contra las adicciones y un compromiso fallido con Lily Collins al éxito de Stranger Things
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: De Guatemala a Venezuela: la lista de los países latinos con más migrantes deportados de EE.UU. en 2025
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: De dólar a peso mexicano, hoy: tipo de cambio en vivo este martes 16 de diciembre
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: “Claro que vale la pena el riesgo”. Tras la muerte su segundo elefante, el creador del santuario defiende su obra
+2025-12-16 17:46:48,631 - INFO - Article already exists in database: Condenaron a prisión perpetua a un joven que asesinó a su madre por codicia
+2025-12-16 17:46:48,632 - INFO - Article already exists in database: Ya hay cancelaciones y reprogramaciones: mañana arrancan las medidas de fuerza de los controladores aéreos que afectarán vuelos domésticos e internacionales
+2025-12-16 17:46:48,632 - INFO - Article already exists in database: Avanza el ICE en Florida: es dueño de una empresa de jardinería y lloró cuando los agentes se llevaron a sus empleados
+2025-12-16 17:46:48,632 - INFO - Article already exists in database: “Los números no cierran”: frigoríficos exportadores adelantaron vacaciones y frenaron la faena
+2025-12-16 17:46:48,632 - INFO - Article already exists in database: Cuándo se cobra el aguinaldo de diciembre 2025
+2025-12-16 17:46:48,632 - INFO - Article already exists in database: Kast propuso la creación de un corredor humanitario para devolver a los migrantes a sus países de origen
+2025-12-16 17:46:48,632 - INFO - Article already exists in database: Los gobernadores peronistas denuncian que Milei los discrimina y articulan una estrategia opositora
+2025-12-16 17:46:48,632 - INFO - Article already exists in database: Jake Paul vs. Anthony Joshua: dónde comprar boletos para la pelea desde US$62
+2025-12-16 17:46:48,632 - INFO - Article already exists in database: Por culpa de la IA, pronostican que se venderá un 2% menos de smartphones en 2026
+2025-12-16 17:46:48,633 - INFO - Article already exists in database: ¿El regreso de Estado Islámico? La reaparición de la bandera negra confirma cómo sigue inspirando ataques en el mundo
+2025-12-16 17:46:48,633 - INFO - Article already exists in database: Gasto hormiga: cómo identificarlo, controlarlo y transformar pequeños consumos en mejores decisiones financieras
+2025-12-16 17:46:48,633 - INFO - Article already exists in database: Su madre la hizo trabajar en un burdel a los 12 y a los 15 la entregó a un hombre treinta años mayor: ahora logró una condena ejemplar
+2025-12-16 17:46:48,633 - INFO - Article already exists in database: Cuánto hay que ganar para ser de clase media en Buenos Aires
+2025-12-16 17:46:48,633 - INFO - Article already exists in database: Insólito: le dieron el premio al MVP de la final de polo de Palermo al jugador equivocado y hay revuelo
+2025-12-16 17:46:48,633 - INFO - Article already exists in database: Brasil: una réplica de la Estatua de la Libertad se derrumbó en medio de un temporal con vientos de más de 100 km/h
+2025-12-16 17:46:48,633 - INFO - Article already exists in database: En medio de las negociaciones de paz, Zelensky ratificó que Ucrania no cederá más territorio a Rusia
+2025-12-16 17:46:48,633 - INFO - Article already exists in database: Es uno de los destinos más elegidos por los argentinos y tiene una opción all inclusive sin habitaciones
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: Terremoto político y mediático en Italia: se venden La Repubblica y La Stampa, dos de los principales diarios opositores
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: Estados Unidos lanzó otro ataque en el Pacífico: tres “narcolanchas” destruidas y ocho muertos
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: Cha Cha Cha en el Movistar Arena, una fiesta del humor absurdo e irreverente
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: Reforma laboral: el oficialismo aceleró en el Senado, doblegó al kirchnerismo y apuesta a firmar dictamen este viernes
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: En el tercer trimestre, la economía creció 3,3% interanual, pero tuvo un pobre desempeño en el período
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: Le alquiló una casa a una compañera y terminó desalojándola por no cuidar el jardín como habían pactado
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: “Héroes invisibles”: el productor argentino que conmovió al presidente del Banco Mundial con su mensaje
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: Cuadernos de las Coimas: las amenazas denunciadas por los empresarios que admitieron los pagos
+2025-12-16 17:46:48,634 - INFO - Article already exists in database: ¿Cómo afecta la reforma laboral a los trabajadores actuales?
+2025-12-16 17:46:48,635 - INFO - Article already exists in database: Quién es Gloria Cisneros, la maestra rural del Impenetrable chaqueño que puede convertirse en la mejor docente del mundo
+2025-12-16 17:46:48,635 - INFO - Article already exists in database: Presupuesto 2026: el Gobierno impuso su dictamen con la derogación del financiamiento a la discapacidad y las universidades
+2025-12-16 17:46:48,635 - INFO - Article already exists in database: OpenAI presenta el nuevo ChatGPT Images, con una edición fotográfica más precisa
+2025-12-16 17:46:48,635 - INFO - Article already exists in database: Atentado en Australia: el ataque estuvo inspirado en Estados Islámico e investigan un viaje de los terroristas a Filipinas
+2025-12-16 17:46:48,635 - INFO - Article already exists in database: Abre paso al salmón: Tierra del Fuego aprobó una nueva ley de acuicultura y proyectan inversiones por hasta US$600 millones
+2025-12-16 17:46:48,635 - INFO - Article already exists in database: Ola de frío: hasta cuándo continúa el clima invernal y las bajas temperaturas en Chicago y Nueva York
+2025-12-16 17:46:48,635 - INFO - Article already exists in database: YPF invertirá US$6000 millones en 2026 pese a la baja del precio del petróleo
+2025-12-16 17:46:48,635 - INFO - Article already exists in database: Vélez le renovó el contrato de unos de sus futbolistas, publicó un video de la firma y filtró su sueldo por error
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: Premios The Best 2025, en vivo: la gala de la FIFA en Doha
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: La dolencia “estigmatizante” que afecta más a los hombres que a las mujeres
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: Colesterol: cuáles son los riesgos de tener el LDL alto y cómo controlarse
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: Cuánto van a cobrar por visitar la Fontana di Trevi
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: Son hermanas, viven y crean juntas en un depto francés de Balvanera que diseñaron a su medida
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: ACDE llamó a fortalecer el diálogo entre empresarios y trabajadores en un encuentro en la planta de Rigolleau
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: Reacción inicial: subió el dólar y el riesgo país perfora los 600 puntos tras los anuncios
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: Vacunos: oferta moderada y precios con altibajos en el Mercado Agroganadero de Cañuelas
+2025-12-16 17:46:48,636 - INFO - Article already exists in database: Después de la denuncia del Gobierno, Tapia se mostró con Infantino en Qatar
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: Así quedó la tabla de ganadores históricos de FIFA The Best, tras la premiación de Ousmane Dembélé
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: Punta del Este: cuánto cuesta alquilar una casa o un departamento durante este verano
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: El apasionado beso de Ángela Torres y Marcos Giles en vivo que revolucionó las redes e hizo real el shippeo de Margelita
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: Sintonía. Javier Milei se reunió con José Antonio Kast en la Casa Rosada
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: Edenor y Edesur: sorpresa entre los usuarios de luz porque llegan boletas con subas inesperadas
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: Los Ángeles Azules en Argentina: cuándo y dónde tocan y cómo comprar las entradas
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: Rivales de Argentina en el Mundial 2026: a quiénes enfrentará la selección, con días y horarios confirmados
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: Intiman a la familia de Novelli a presentar un abogado en el caso $LIBRA: habían vaciado una caja de seguridad después del criptoescándalo
+2025-12-16 17:46:48,637 - INFO - Article already exists in database: Argentina denunció en la ONU la “desaparición forzada” del gendarme Nahuel Gallo, detenido ilegalmente en Venezuela
+2025-12-16 17:46:48,638 - INFO - Article already exists in database: Renunció el presidente de la Comisión Nacional de Energía Atómica: lo reemplazará Martín Porro
+2025-12-16 17:46:48,638 - INFO - Article already exists in database: La Corte designó conjueces para definir si reabre una causa de lavado contra Jorge Macri
+2025-12-16 17:46:48,638 - INFO - Article already exists in database: Con firmas de aliados en disidencia, el oficialismo consiguió dictamen del Presupuesto 2026 y buscará aprobarlo este miércoles en Diputados
+2025-12-16 17:46:48,638 - INFO - Article already exists in database: Javier Milei recibió al presidente electo de Chile José Antonio Kast: migrantes, minerales y el nombre de un funcionario clave en las conversaciones
+2025-12-16 17:46:48,639 - INFO - Article already exists in database: El Gobierno apura un tratamiento exprés de la reforma laboral y buscará aprobarla con el Presupuesto
+2025-12-16 17:46:48,639 - INFO - Article already exists in database: La Cámara de Casación confirmó otra condena por lavado de dinero contra Lázaro Báez
+2025-12-16 17:46:48,639 - INFO - Article already exists in database: La Justicia ordenó nuevas medidas sobre la mansión en Pilar y para determinar de quién son los vehículos de lujo que secuestraron
+2025-12-16 17:46:48,639 - INFO - Article already exists in database: Presupuesto 2026, EN VIVO: todo sobre el debate en comisión de Diputados de un proyecto clave para el Gobierno
+2025-12-16 17:46:48,640 - INFO - Article already exists in database: Un año después, el mismo lugar: la foto del bombero donde ahora murió mientras apagaba un incendio
+2025-12-16 17:46:48,640 - INFO - Article already exists in database: Murió Kenya, la última elefanta en cautiverio que tenía la Argentina y había enviado a un santuario en Brasil
+2025-12-16 17:46:48,640 - INFO - Article already exists in database: Tragedia en la Costanera: un joven se metió al agua con cinco chicos y murió ahogado
+2025-12-16 17:46:48,640 - INFO - Article already exists in database: Quién era Matías Di Paolo, el bombero que murió atropellado cuando apagaba un incendio en El Palomar
+2025-12-16 17:46:48,640 - INFO - Article already exists in database: Mar del Plata: un motociclista voló por el aire tras ser atropellado por un auto que cruzó el semáforo en rojo
+2025-12-16 17:46:48,641 - INFO - Article already exists in database: En vacaciones, Genios invita a los chicos a la Escuela de Monstruos
+2025-12-16 17:46:48,641 - INFO - Article already exists in database: Escándalo en Aeroparque: bajaron de un avión a un grupo de turistas borrachos que provocaban disturbios
+2025-12-16 17:46:48,641 - INFO - Article already exists in database: Echaron a la policía que hacía videos hot con el uniforme por comportamiento contrario "a  la ética y el decoro"
+2025-12-16 17:46:48,641 - INFO - Article already exists in database: Logran que la vacuna del Covid de Pfizer no cause daño cardíaco y que la Arvac frene la cepa Frankenstein
+2025-12-16 17:46:48,641 - INFO - Article already exists in database: Tenía $ 17 millones de todo un curso para pagar la fiesta de egresados y no lo hizo: "Tengo problemas con el casino"
+2025-12-16 17:46:48,641 - INFO - Saved 2 new articles to database, 118 duplicates skipped
+2025-12-16 17:47:53,740 - INFO - Connected to PostgreSQL database
+2025-12-16 17:47:53,740 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-16 17:47:56,015 - INFO - Found 100 articles from la_nacion
+2025-12-16 17:47:56,015 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-16 17:47:56,146 - INFO - Found 10 articles from clarin_politica
+2025-12-16 17:47:56,146 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-16 17:47:56,295 - INFO - Found 10 articles from clarin_sociedad
+2025-12-16 17:47:56,295 - INFO - Total articles crawled: 120
+2025-12-16 17:47:56,297 - INFO - Article already exists in database: Faustino Oro: el pequeño genio que quiere alcanzar la cima del ajedrez mundial
+2025-12-16 17:47:56,298 - INFO - Article already exists in database: Cinco mejores frutas para reducir el hígado graso de forma natural
+2025-12-16 17:47:56,298 - INFO - Article already exists in database: A cuánto cotizó el dólar este martes 16 de diciembre
+2025-12-16 17:47:56,298 - INFO - Article already exists in database: Alerta por la “súper gripe” en Reino Unido: una patóloga advirtió que el brote llegará a la Argentina
+2025-12-16 17:47:56,298 - INFO - Article already exists in database: De quién es la plata de Chiqui Tapia
+2025-12-16 17:47:56,298 - INFO - Article already exists in database: Un cardiólogo explicó por qué hay más infartos agudos, como el de Levinton: “No sentirte estable es un factor de riesgo”
+2025-12-16 17:47:56,298 - INFO - Article already exists in database: El único estudio que ayuda a detectar con anticipación el cáncer de pulmón, según especialista
+2025-12-16 17:47:56,299 - INFO - Article already exists in database: Cambió el pronóstico: cuándo llueve en Buenos Aires, según el SMN
+2025-12-16 17:47:56,299 - INFO - Article already exists in database: Reforma laboral: en qué consiste el proyecto de Milei y cómo sigue el debate, este lunes 15
+2025-12-16 17:47:56,299 - INFO - Article already exists in database: ¿Cuáles son los principales puntos de la reforma laboral presentada por Milei?
+2025-12-16 17:47:56,299 - INFO - Article already exists in database: ¿Cuál es el precio de alquiler de una casa de verano por día a menos de 50km de Caba?
+2025-12-16 17:47:56,299 - INFO - Article already exists in database: No son las Cataratas de Iguazú: el tesoro natural más salvaje de Misiones
+2025-12-16 17:47:56,299 - INFO - Article already exists in database: Para mayores de 60: estos son los 5 mejores alimentos para cuidar su cerebro y memoria
+2025-12-16 17:47:56,299 - INFO - Article already exists in database: Noticias de Florida hoy, en vivo: el hallazgo de una mujer desaparecida hace 40 años y otras novedades este martes 16 de diciembre
+2025-12-16 17:47:56,299 - INFO - Article already exists in database: Video: una avioneta intentó aterrizar de emergencia y se estrelló contra un depósito
+2025-12-16 17:47:56,300 - INFO - Article already exists in database: Cuándo será el próximo eclipse solar total que llevará al mundo a oscurecerse por seis minutos
+2025-12-16 17:47:56,300 - INFO - Article already exists in database: Video: así fue la chilena que ganó el Premio Puskas como mejor gol y que fue hecha por un argentino
+2025-12-16 17:47:56,300 - INFO - Article already exists in database: Es venezolana, perdió el TPS y fue detenida por el ICE en Florida cuando iba a trabajar: ahora la llevaron a Texas
+2025-12-16 17:47:56,300 - INFO - Article already exists in database: “Hay chicos atrapados por las apuestas”. Crearon un plan para evitar que más adolescentes caigan en el juego online
+2025-12-16 17:47:56,300 - INFO - Article already exists in database: El emotivo tatuaje que Nico Vázquez se hizo en honor a su hermano
+2025-12-16 17:47:56,300 - INFO - Article already exists in database: Un grupo de padres protagonizó una violenta pelea en un partido de fútbol infantil en Lanús
+2025-12-16 17:47:56,300 - INFO - Article already exists in database: ¿Cuánta energía consumen las luces de Navidad y cómo impactan en la factura?
+2025-12-16 17:47:56,300 - INFO - Article already exists in database: Investigan la muerte de un soldado de la custodia de Milei, que fue encontrado con un tiro en la cabeza en la Quinta de Olivos: habría dejado una carta que refuerza la hipótesis de un suicidio
+2025-12-16 17:47:56,301 - INFO - Article already exists in database: Javier Milei, en vivo: las últimas medidas del Gobierno
+2025-12-16 17:47:56,301 - INFO - Article already exists in database: El efecto en los riñones de comer kéfir todos los días
+2025-12-16 17:47:56,301 - INFO - Article already exists in database: Hasta cuándo puede mantenerse la carne en el freezer sin que se pudra
+2025-12-16 17:47:56,301 - INFO - Article already exists in database: Jennifer Aniston lo sumó después de los 50 años y es clave para envejecer con vitalidad: el hábito a tener en cuenta
+2025-12-16 17:47:56,301 - INFO - Article already exists in database: No se acordaba cómo se conocieron pero su trágica historia lo marcó: Pipo Cipolatti y el amor que lo atravesó para siempre
+2025-12-16 17:47:56,301 - INFO - Article already exists in database: Homero Pettinato rompió el silencio sobre los chats explosivos con Sofía Gonet
+2025-12-16 17:47:56,301 - INFO - Article already exists in database: La historia de superación de Alan Lez: de casi ganar La Voz Argentina a actuar en el show de Lali Espósito en Vélez
+2025-12-16 17:47:56,301 - INFO - Article already exists in database: La historia de Keiko, la orca que protagonizó Liberen a Willy, pero no tuvo el final feliz de la película
+2025-12-16 17:47:56,302 - INFO - Article already exists in database: No fue Dibu esta vez: quién ganó el premio The Best a mejor arquero
+2025-12-16 17:47:56,302 - INFO - Article already exists in database: De no creer: la rutina visual de un jugador para activar las neuronas antes del partido que da la vuelta al mundo
+2025-12-16 17:47:56,302 - INFO - Article already exists in database: Acertijo visual: detectá el error en la imagen en tan solo 15 segundos
+2025-12-16 17:47:56,302 - INFO - Article already exists in database: Fergie se reunió con los Black Eyed Peas tras ocho años, emocionó a los fans y revolucionó las redes
+2025-12-16 17:47:56,302 - INFO - Article already exists in database: El drama de Emiliano Pinsón en medio de su tratamiento contra el Parkinson: por qué no puede volver al país
+2025-12-16 17:47:56,302 - INFO - Article already exists in database: Este es el hallazgo arqueológico del año
+2025-12-16 17:47:56,302 - INFO - Article already exists in database: Las fotos íntimas de Julián Álvarez y Emilia Ferrero en la recta final del embarazo
+2025-12-16 17:47:56,302 - INFO - Article already exists in database: Sufrió un terrible accidente cuando era un bebé, los médicos pronosticaron lo peor pero se equivocaron: hoy brilla e ilusiona a todos
+2025-12-16 17:47:56,303 - INFO - Article already exists in database: Fue querido por todos, marcó una era y ahora que se retiró brilla en el Bailando italiano
+2025-12-16 17:47:56,303 - INFO - Article already exists in database: Descubrieron un ser que no está ni vivo ni muerto y aseguran que podría cambiar el mundo
+2025-12-16 17:47:56,303 - INFO - Article already exists in database: Gastón Edul sufrió un accidente doméstico y reveló qué le pasó para que nadie lo repita: “Nunca separen la carne así”
+2025-12-16 17:47:56,303 - INFO - Article already exists in database: El exclusivo destino en los Alpes franceses que eligió Maxi López para una escapada con Daniela Christiansson
+2025-12-16 17:47:56,303 - INFO - Article already exists in database: Huevos rellenos: la receta “alocada” para hacer en Navidad y sorprender a la familia
+2025-12-16 17:47:56,303 - INFO - Article already exists in database: Renunció el titular de la Comisión Nacional de Energía Atómica: el Gobierno ya designó a su reemplazante
+2025-12-16 17:47:56,303 - INFO - Article already exists in database: Qué es de la vida de Cary Elwes, el protagonista de La princesa prometida
+2025-12-16 17:47:56,303 - INFO - Article already exists in database: Jamie Campbell Bower: de su lucha contra las adicciones y un compromiso fallido con Lily Collins al éxito de Stranger Things
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: De Guatemala a Venezuela: la lista de los países latinos con más migrantes deportados de EE.UU. en 2025
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: De dólar a peso mexicano, hoy: tipo de cambio en vivo este martes 16 de diciembre
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: “Claro que vale la pena el riesgo”. Tras la muerte su segundo elefante, el creador del santuario defiende su obra
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: Condenaron a prisión perpetua a un joven que asesinó a su madre por codicia
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: Ya hay cancelaciones y reprogramaciones: mañana arrancan las medidas de fuerza de los controladores aéreos que afectarán vuelos domésticos e internacionales
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: Avanza el ICE en Florida: es dueño de una empresa de jardinería y lloró cuando los agentes se llevaron a sus empleados
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: “Los números no cierran”: frigoríficos exportadores adelantaron vacaciones y frenaron la faena
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: Cuándo se cobra el aguinaldo de diciembre 2025
+2025-12-16 17:47:56,304 - INFO - Article already exists in database: Kast propuso la creación de un corredor humanitario para devolver a los migrantes a sus países de origen
+2025-12-16 17:47:56,305 - INFO - Article already exists in database: Los gobernadores peronistas denuncian que Milei los discrimina y articulan una estrategia opositora
+2025-12-16 17:47:56,305 - INFO - Article already exists in database: Jake Paul vs. Anthony Joshua: dónde comprar boletos para la pelea desde US$62
+2025-12-16 17:47:56,305 - INFO - Article already exists in database: Por culpa de la IA, pronostican que se venderá un 2% menos de smartphones en 2026
+2025-12-16 17:47:56,305 - INFO - Article already exists in database: ¿El regreso de Estado Islámico? La reaparición de la bandera negra confirma cómo sigue inspirando ataques en el mundo
+2025-12-16 17:47:56,305 - INFO - Article already exists in database: Gasto hormiga: cómo identificarlo, controlarlo y transformar pequeños consumos en mejores decisiones financieras
+2025-12-16 17:47:56,305 - INFO - Article already exists in database: Su madre la hizo trabajar en un burdel a los 12 y a los 15 la entregó a un hombre treinta años mayor: ahora logró una condena ejemplar
+2025-12-16 17:47:56,305 - INFO - Article already exists in database: Cuánto hay que ganar para ser de clase media en Buenos Aires
+2025-12-16 17:47:56,305 - INFO - Article already exists in database: Insólito: le dieron el premio al MVP de la final de polo de Palermo al jugador equivocado y hay revuelo
+2025-12-16 17:47:56,306 - INFO - Article already exists in database: Brasil: una réplica de la Estatua de la Libertad se derrumbó en medio de un temporal con vientos de más de 100 km/h
+2025-12-16 17:47:56,306 - INFO - Article already exists in database: En medio de las negociaciones de paz, Zelensky ratificó que Ucrania no cederá más territorio a Rusia
+2025-12-16 17:47:56,306 - INFO - Article already exists in database: Es uno de los destinos más elegidos por los argentinos y tiene una opción all inclusive sin habitaciones
+2025-12-16 17:47:56,306 - INFO - Article already exists in database: Terremoto político y mediático en Italia: se venden La Repubblica y La Stampa, dos de los principales diarios opositores
+2025-12-16 17:47:56,306 - INFO - Article already exists in database: Estados Unidos lanzó otro ataque en el Pacífico: tres “narcolanchas” destruidas y ocho muertos
+2025-12-16 17:47:56,306 - INFO - Article already exists in database: Cha Cha Cha en el Movistar Arena, una fiesta del humor absurdo e irreverente
+2025-12-16 17:47:56,306 - INFO - Article already exists in database: Reforma laboral: el oficialismo aceleró en el Senado, doblegó al kirchnerismo y apuesta a firmar dictamen este viernes
+2025-12-16 17:47:56,306 - INFO - Article already exists in database: En el tercer trimestre, la economía creció 3,3% interanual, pero tuvo un pobre desempeño en el período
+2025-12-16 17:47:56,307 - INFO - Article already exists in database: Le alquiló una casa a una compañera y terminó desalojándola por no cuidar el jardín como habían pactado
+2025-12-16 17:47:56,307 - INFO - Article already exists in database: “Héroes invisibles”: el productor argentino que conmovió al presidente del Banco Mundial con su mensaje
+2025-12-16 17:47:56,307 - INFO - Article already exists in database: Cuadernos de las Coimas: las amenazas denunciadas por los empresarios que admitieron los pagos
+2025-12-16 17:47:56,307 - INFO - Article already exists in database: ¿Cómo afecta la reforma laboral a los trabajadores actuales?
+2025-12-16 17:47:56,307 - INFO - Article already exists in database: Quién es Gloria Cisneros, la maestra rural del Impenetrable chaqueño que puede convertirse en la mejor docente del mundo
+2025-12-16 17:47:56,307 - INFO - Article already exists in database: Presupuesto 2026: el Gobierno impuso su dictamen con la derogación del financiamiento a la discapacidad y las universidades
+2025-12-16 17:47:56,308 - INFO - Article already exists in database: OpenAI presenta el nuevo ChatGPT Images, con una edición fotográfica más precisa
+2025-12-16 17:47:56,308 - INFO - Article already exists in database: Atentado en Australia: el ataque estuvo inspirado en Estados Islámico e investigan un viaje de los terroristas a Filipinas
+2025-12-16 17:47:56,308 - INFO - Article already exists in database: Abre paso al salmón: Tierra del Fuego aprobó una nueva ley de acuicultura y proyectan inversiones por hasta US$600 millones
+2025-12-16 17:47:56,308 - INFO - Article already exists in database: Ola de frío: hasta cuándo continúa el clima invernal y las bajas temperaturas en Chicago y Nueva York
+2025-12-16 17:47:56,308 - INFO - Article already exists in database: YPF invertirá US$6000 millones en 2026 pese a la baja del precio del petróleo
+2025-12-16 17:47:56,309 - INFO - Article already exists in database: Vélez le renovó el contrato de unos de sus futbolistas, publicó un video de la firma y filtró su sueldo por error
+2025-12-16 17:47:56,309 - INFO - Article already exists in database: Premios The Best 2025, en vivo: la gala de la FIFA en Doha
+2025-12-16 17:47:56,309 - INFO - Article already exists in database: La dolencia “estigmatizante” que afecta más a los hombres que a las mujeres
+2025-12-16 17:47:56,309 - INFO - Article already exists in database: Colesterol: cuáles son los riesgos de tener el LDL alto y cómo controlarse
+2025-12-16 17:47:56,310 - INFO - Article already exists in database: Cuánto van a cobrar por visitar la Fontana di Trevi
+2025-12-16 17:47:56,310 - INFO - Article already exists in database: Son hermanas, viven y crean juntas en un depto francés de Balvanera que diseñaron a su medida
+2025-12-16 17:47:56,310 - INFO - Article already exists in database: ACDE llamó a fortalecer el diálogo entre empresarios y trabajadores en un encuentro en la planta de Rigolleau
+2025-12-16 17:47:56,310 - INFO - Article already exists in database: Reacción inicial: subió el dólar y el riesgo país perfora los 600 puntos tras los anuncios
+2025-12-16 17:47:56,311 - INFO - Article already exists in database: Vacunos: oferta moderada y precios con altibajos en el Mercado Agroganadero de Cañuelas
+2025-12-16 17:47:56,311 - INFO - Article already exists in database: Después de la denuncia del Gobierno, Tapia se mostró con Infantino en Qatar
+2025-12-16 17:47:56,311 - INFO - Article already exists in database: Así quedó la tabla de ganadores históricos de FIFA The Best, tras la premiación de Ousmane Dembélé
+2025-12-16 17:47:56,311 - INFO - Article already exists in database: Punta del Este: cuánto cuesta alquilar una casa o un departamento durante este verano
+2025-12-16 17:47:56,311 - INFO - Article already exists in database: El apasionado beso de Ángela Torres y Marcos Giles en vivo que revolucionó las redes e hizo real el shippeo de Margelita
+2025-12-16 17:47:56,311 - INFO - Article already exists in database: Sintonía. Javier Milei se reunió con José Antonio Kast en la Casa Rosada
+2025-12-16 17:47:56,311 - INFO - Article already exists in database: Edenor y Edesur: sorpresa entre los usuarios de luz porque llegan boletas con subas inesperadas
+2025-12-16 17:47:56,311 - INFO - Article already exists in database: Los Ángeles Azules en Argentina: cuándo y dónde tocan y cómo comprar las entradas
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: Rivales de Argentina en el Mundial 2026: a quiénes enfrentará la selección, con días y horarios confirmados
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: Intiman a la familia de Novelli a presentar un abogado en el caso $LIBRA: habían vaciado una caja de seguridad después del criptoescándalo
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: Argentina denunció en la ONU la “desaparición forzada” del gendarme Nahuel Gallo, detenido ilegalmente en Venezuela
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: Renunció el presidente de la Comisión Nacional de Energía Atómica: lo reemplazará Martín Porro
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: La Corte designó conjueces para definir si reabre una causa de lavado contra Jorge Macri
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: Con firmas de aliados en disidencia, el oficialismo consiguió dictamen del Presupuesto 2026 y buscará aprobarlo este miércoles en Diputados
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: Javier Milei recibió al presidente electo de Chile José Antonio Kast: migrantes, minerales y el nombre de un funcionario clave en las conversaciones
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: El Gobierno apura un tratamiento exprés de la reforma laboral y buscará aprobarla con el Presupuesto
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: La Cámara de Casación confirmó otra condena por lavado de dinero contra Lázaro Báez
+2025-12-16 17:47:56,312 - INFO - Article already exists in database: La Justicia ordenó nuevas medidas sobre la mansión en Pilar y para determinar de quién son los vehículos de lujo que secuestraron
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Presupuesto 2026, EN VIVO: todo sobre el debate en comisión de Diputados de un proyecto clave para el Gobierno
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Un año después, el mismo lugar: la foto del bombero donde ahora murió mientras apagaba un incendio
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Murió Kenya, la última elefanta en cautiverio que tenía la Argentina y había enviado a un santuario en Brasil
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Tragedia en la Costanera: un joven se metió al agua con cinco chicos y murió ahogado
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Quién era Matías Di Paolo, el bombero que murió atropellado cuando apagaba un incendio en El Palomar
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Mar del Plata: un motociclista voló por el aire tras ser atropellado por un auto que cruzó el semáforo en rojo
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: En vacaciones, Genios invita a los chicos a la Escuela de Monstruos
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Escándalo en Aeroparque: bajaron de un avión a un grupo de turistas borrachos que provocaban disturbios
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Echaron a la policía que hacía videos hot con el uniforme por comportamiento contrario "a  la ética y el decoro"
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Logran que la vacuna del Covid de Pfizer no cause daño cardíaco y que la Arvac frene la cepa Frankenstein
+2025-12-16 17:47:56,313 - INFO - Article already exists in database: Tenía $ 17 millones de todo un curso para pagar la fiesta de egresados y no lo hizo: "Tengo problemas con el casino"
+2025-12-16 17:47:56,313 - INFO - Saved 0 new articles to database, 120 duplicates skipped
+2025-12-16 19:52:06,158 - INFO - Connected to PostgreSQL database
+2025-12-16 19:52:06,158 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-16 19:52:06,800 - INFO - Found 100 articles from la_nacion
+2025-12-16 19:52:06,800 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-16 19:52:06,970 - INFO - Found 10 articles from clarin_politica
+2025-12-16 19:52:06,970 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-16 19:52:07,070 - INFO - Found 10 articles from clarin_sociedad
+2025-12-16 19:52:07,070 - INFO - Total articles crawled: 120
+2025-12-16 19:52:07,073 - INFO - Article already exists in database: Faustino Oro: el pequeño genio que quiere alcanzar la cima del ajedrez mundial
+2025-12-16 19:52:07,073 - INFO - Article already exists in database: Reforma laboral: en qué consiste el proyecto de Milei y cómo sigue el debate, este lunes 15
+2025-12-16 19:52:07,094 - INFO - Successfully inserted new article: La recibieron al grito de “te amamos” y estuvo nueve días en la cárcel: a diez años de Moria Casán presa en Paraguay (ID: 123)
+2025-12-16 19:52:07,098 - INFO - Successfully inserted new article: Jefe del ente recaudador: las causas judiciales de Andrés Vázquez, el nuevo titular de ARCA (ID: 124)
+2025-12-16 19:52:07,098 - INFO - Article already exists in database: Javier Milei, en vivo: las últimas medidas del Gobierno
+2025-12-16 19:52:07,099 - INFO - Article already exists in database: Video: una avioneta intentó aterrizar de emergencia y se estrelló contra un depósito
+2025-12-16 19:52:07,101 - INFO - Successfully inserted new article: El descargo de Sofía Gonet tras la polémica de los chats con Homero Pettinato (ID: 125)
+2025-12-16 19:52:07,101 - INFO - Article already exists in database: Cuadernos de las Coimas: las amenazas denunciadas por los empresarios que admitieron los pagos
+2025-12-16 19:52:07,101 - INFO - Article already exists in database: ¿Cuáles son los principales puntos de la reforma laboral presentada por Milei?
+2025-12-16 19:52:07,104 - INFO - Successfully inserted new article: Son argentinos arrancaron con su proyecto hace un año y ya facturan $80 millones por mes (ID: 126)
+2025-12-16 19:52:07,106 - INFO - Successfully inserted new article: El “Corolario Trump” a la luz de la irrelevancia latinoamericana (ID: 127)
+2025-12-16 19:52:07,110 - INFO - Successfully inserted new article: HB 253: el consejo de la Policía de Florida que no deja dudas sobre cómo evitar multas por las placas de los autos (ID: 128)
+2025-12-16 19:52:07,112 - INFO - Successfully inserted new article: Lanzaron el ranking de las mejores galletitas del mundo y la Argentina logró llegar al podio con su producto estrella (ID: 129)
+2025-12-16 19:52:07,115 - INFO - Successfully inserted new article: “Quedaron como un colador”: una intensa granizada causó daños millonarios en viveros cítricos y viñedos de Entre Ríos (ID: 130)
+2025-12-16 19:52:07,118 - INFO - Successfully inserted new article: La jefa de gabinete de Trump habló de todo en una explosiva entrevista y dijo que el presidente tiene “personalidad de alcohólico” (ID: 131)
+2025-12-16 19:52:07,120 - INFO - Successfully inserted new article: La película Belén, candidata por la Argentina, sigue en carrera por el Oscar internacional (ID: 132)
+2025-12-16 19:52:07,120 - INFO - Article already exists in database: Noticias de Florida hoy, en vivo: el hallazgo de una mujer desaparecida hace 40 años y otras novedades este martes 16 de diciembre
+2025-12-16 19:52:07,123 - INFO - Successfully inserted new article: Nueva York demanda a UPS por falta de pago a miles de empleados: “Jornadas brutales en el frío por los paquetes navideños” (ID: 133)
+2025-12-16 19:52:07,125 - INFO - Successfully inserted new article: Lanús: un empleado de una hamburguesería frenó a trompadas a un ladrón en fuga y evitó el robo de una bicicleta (ID: 134)
+2025-12-16 19:52:07,127 - INFO - Successfully inserted new article: Portazo para Gavin Newsom: la compañía que abandona California y por la que podría subir el precio de la gasolina (ID: 135)
+2025-12-16 19:52:07,128 - INFO - Article already exists in database: Insólito: le dieron el premio al MVP de la final de polo de Palermo al jugador equivocado y hay revuelo
+2025-12-16 19:52:07,130 - INFO - Successfully inserted new article: Caputo recibió a la UIA en medio de la preocupación de los industriales por la caída en la actividad y la ola importadora (ID: 136)
+2025-12-16 19:52:07,133 - INFO - Successfully inserted new article: Opinión. Modernización laboral: una oportunidad histórica para el campo argentino (ID: 137)
+2025-12-16 19:52:07,135 - INFO - Successfully inserted new article: Los cinco rituales que tenés que hacer en Año Nuevo para atraer la prosperidad y la buena suerte (ID: 138)
+2025-12-16 19:52:07,138 - INFO - Successfully inserted new article: “Estaba el saco roto”: por qué YPF quiere un socio para su negocio de agro (ID: 139)
+2025-12-16 19:52:07,140 - INFO - Successfully inserted new article: Tragedia en Colombia: un micro escolar cayó por un precipicio y murieron 17 adolescentes (ID: 140)
+2025-12-16 19:52:07,140 - INFO - Article already exists in database: Alerta por la “súper gripe” en Reino Unido: una patóloga advirtió que el brote llegará a la Argentina
+2025-12-16 19:52:07,140 - INFO - Article already exists in database: Un cardiólogo explicó por qué hay más infartos agudos, como el de Levinton: “No sentirte estable es un factor de riesgo”
+2025-12-16 19:52:07,143 - INFO - Successfully inserted new article: Para amateurs: cómo hacer carne desmechada y renovar el menú navideño (ID: 141)
+2025-12-16 19:52:07,143 - INFO - Article already exists in database: El único estudio que ayuda a detectar con anticipación el cáncer de pulmón, según especialista
+2025-12-16 19:52:07,143 - INFO - Article already exists in database: Cambió el pronóstico: cuándo llueve en Buenos Aires, según el SMN
+2025-12-16 19:52:07,145 - INFO - Successfully inserted new article: Qué pasa si envío un documento al Uscis con una foto tomada hace más de tres años: últimas actualizaciones de migración (ID: 142)
+2025-12-16 19:52:07,146 - INFO - Article already exists in database: Es uno de los destinos más elegidos por los argentinos y tiene una opción all inclusive sin habitaciones
+2025-12-16 19:52:07,149 - INFO - Successfully inserted new article: Es hondureña, fue a tramitar su permiso de trabajo y terminó deportada: el ICE la separó de su bebé en plena cita (ID: 143)
+2025-12-16 19:52:07,151 - INFO - Successfully inserted new article: Por qué Surinam podría ser eliminado del Mundial 2026 y qué selección latina lo reemplazaría (ID: 144)
+2025-12-16 19:52:07,153 - INFO - Successfully inserted new article: Era un alumno ejemplar en Florida, pero el ICE lo deportó a Honduras por manejar el auto de un migrante indocumentado (ID: 145)
+2025-12-16 19:52:07,156 - INFO - Successfully inserted new article: EE.UU. designó como “terrorista” al Clan del Golfo, el principal cartel de Colombia (ID: 146)
+2025-12-16 19:52:07,158 - INFO - Successfully inserted new article: El grupo que estaba detrás del supuesto atentado terrorista frustrado en Los Ángeles por el FBI (ID: 147)
+2025-12-16 19:52:07,158 - INFO - Article already exists in database: Renunció el titular de la Comisión Nacional de Energía Atómica: el Gobierno ya designó a su reemplazante
+2025-12-16 19:52:07,160 - INFO - Successfully inserted new article: Magario renunció a la banca de diputada que ganó en septiembre y la reemplaza una aliada del intendente Secco (ID: 148)
+2025-12-16 19:52:07,163 - INFO - Successfully inserted new article: Descubren una escalera subterránea que conduce a la “Pompeya perdida” donde los romanos hacían fiestas privadas (ID: 149)
+2025-12-16 19:52:07,163 - INFO - Article already exists in database: Un custodio de Milei apareció muerto con un tiro en la cabeza en la Quinta de Olivos
+2025-12-16 19:52:07,166 - INFO - Successfully inserted new article: “El sacrificio de una vida”: un productor denunció el faltante de más de 100 vacunos valuados en $145 millones (ID: 150)
+2025-12-16 19:52:07,168 - INFO - Successfully inserted new article: La crisis peronista: el kirchnerismo suma a Zamora, bautiza “Popular” al nuevo interbloque en el Senado y ya hay polémica interna (ID: 151)
+2025-12-16 19:52:07,168 - INFO - Article already exists in database: Reacción inicial: subió el dólar y el riesgo país perforó los 600 puntos tras los anuncios
+2025-12-16 19:52:07,170 - INFO - Successfully inserted new article: Vuelco inesperado en el caso de una niña que desapareció hace 40 años: la hallaron viva en Florida y detuvieron a su madre (ID: 152)
+2025-12-16 19:52:07,173 - INFO - Successfully inserted new article: Cuántos años tiene Bettina Anderson, la prometida de Donald Trump Jr. (ID: 153)
+2025-12-16 19:52:07,175 - INFO - Successfully inserted new article: Qué dice la carta que dejó el custodio hallado muerto en la Quinta de Olivos (ID: 154)
+2025-12-16 19:52:07,175 - INFO - Article already exists in database: “Los números no cierran”: frigoríficos exportadores adelantaron vacaciones y frenaron la faena
+2025-12-16 19:52:07,177 - INFO - Successfully inserted new article: Trump amplía la lista de países con prohibición de viaje a EE.UU. y les cierra la entrada al país a los palestinos (ID: 155)
+2025-12-16 19:52:07,180 - INFO - Successfully inserted new article: El video del momento en que una réplica de la Estatua de la Libertad se desplomó en Brasil (ID: 156)
+2025-12-16 19:52:07,182 - INFO - Successfully inserted new article: Hallazgo en el Triángulo de las Bermudas: descubren una enorme anomalía que desafía todas las teorías (ID: 157)
+2025-12-16 19:52:07,185 - INFO - Successfully inserted new article: Abogados advierten los riesgos que corren los inmigrantes en EE.UU. que deciden tomar vuelos en Navidad (ID: 158)
+2025-12-16 19:52:07,187 - INFO - Successfully inserted new article: Juan Carlos “Toti” Pasman conducirá la segunda mañana de La Red (ID: 159)
+2025-12-16 19:52:07,189 - INFO - Successfully inserted new article: El boom de la técnica que potencia el sabor y la terneza de la carne: cómo la aplican las parrillas de Buenos Aires (ID: 160)
+2025-12-16 19:52:07,191 - INFO - Successfully inserted new article: La China Suárez compartió una salida con Icardi en Turquía y generó polémica con su look (ID: 161)
+2025-12-16 19:52:07,191 - INFO - Article already exists in database: Cinco mejores frutas para reducir el hígado graso de forma natural
+2025-12-16 19:52:07,192 - INFO - Article already exists in database: A cuánto cotizó el dólar este martes 16 de diciembre
+2025-12-16 19:52:07,192 - INFO - Article already exists in database: De quién es la plata de Chiqui Tapia
+2025-12-16 19:52:07,192 - INFO - Article already exists in database: ¿Cuál es el precio de alquiler de una casa de verano por día a menos de 50km de Caba?
+2025-12-16 19:52:07,192 - INFO - Article already exists in database: No son las Cataratas de Iguazú: el tesoro natural más salvaje de Misiones
+2025-12-16 19:52:07,192 - INFO - Article already exists in database: Para mayores de 60: estos son los 5 mejores alimentos para cuidar su cerebro y memoria
+2025-12-16 19:52:07,192 - INFO - Article already exists in database: Cuándo será el próximo eclipse solar total que llevará al mundo a oscurecerse por seis minutos
+2025-12-16 19:52:07,192 - INFO - Article already exists in database: Video: así fue la chilena que ganó el Premio Puskas como mejor gol y que fue hecha por un argentino
+2025-12-16 19:52:07,193 - INFO - Article already exists in database: Es venezolana, perdió el TPS y fue detenida por el ICE en Florida cuando iba a trabajar: ahora la llevaron a Texas
+2025-12-16 19:52:07,193 - INFO - Article already exists in database: “Hay chicos atrapados por las apuestas”. Crearon un plan para evitar que más adolescentes caigan en el juego online
+2025-12-16 19:52:07,193 - INFO - Article already exists in database: El emotivo tatuaje que Nico Vázquez se hizo en honor a su hermano
+2025-12-16 19:52:07,193 - INFO - Article already exists in database: Un grupo de padres protagonizó una violenta pelea en un partido de fútbol infantil en Lanús
+2025-12-16 19:52:07,193 - INFO - Article already exists in database: ¿Cuánta energía consumen las luces de Navidad y cómo impactan en la factura?
+2025-12-16 19:52:07,193 - INFO - Article already exists in database: El efecto en los riñones de comer kéfir todos los días
+2025-12-16 19:52:07,193 - INFO - Article already exists in database: Hasta cuándo puede mantenerse la carne en el freezer sin que se pudra
+2025-12-16 19:52:07,193 - INFO - Article already exists in database: Jennifer Aniston lo sumó después de los 50 años y es clave para envejecer con vitalidad: el hábito a tener en cuenta
+2025-12-16 19:52:07,194 - INFO - Article already exists in database: No se acordaba cómo se conocieron pero su trágica historia lo marcó: Pipo Cipolatti y el amor que lo atravesó para siempre
+2025-12-16 19:52:07,194 - INFO - Article already exists in database: Homero Pettinato rompió el silencio sobre los chats explosivos con Sofía Gonet
+2025-12-16 19:52:07,194 - INFO - Article already exists in database: La historia de superación de Alan Lez: de casi ganar La Voz Argentina a actuar en el show de Lali Espósito en Vélez
+2025-12-16 19:52:07,194 - INFO - Article already exists in database: La historia de Keiko, la orca que protagonizó Liberen a Willy, pero no tuvo el final feliz de la película
+2025-12-16 19:52:07,194 - INFO - Article already exists in database: No fue Dibu esta vez: quién ganó el premio The Best a mejor arquero
+2025-12-16 19:52:07,194 - INFO - Article already exists in database: De no creer: la rutina visual de un jugador para activar las neuronas antes del partido que da la vuelta al mundo
+2025-12-16 19:52:07,195 - INFO - Article already exists in database: Acertijo visual: detectá el error en la imagen en tan solo 15 segundos
+2025-12-16 19:52:07,195 - INFO - Article already exists in database: Fergie se reunió con los Black Eyed Peas tras ocho años, emocionó a los fans y revolucionó las redes
+2025-12-16 19:52:07,195 - INFO - Article already exists in database: El drama de Emiliano Pinsón en medio de su tratamiento contra el Parkinson: por qué no puede volver al país
+2025-12-16 19:52:07,195 - INFO - Article already exists in database: Este es el hallazgo arqueológico del año
+2025-12-16 19:52:07,195 - INFO - Article already exists in database: Las fotos íntimas de Julián Álvarez y Emilia Ferrero en la recta final del embarazo
+2025-12-16 19:52:07,195 - INFO - Article already exists in database: Sufrió un terrible accidente cuando era un bebé, los médicos pronosticaron lo peor pero se equivocaron: hoy brilla e ilusiona a todos
+2025-12-16 19:52:07,196 - INFO - Article already exists in database: Fue querido por todos, marcó una era y ahora que se retiró brilla en el Bailando italiano
+2025-12-16 19:52:07,196 - INFO - Article already exists in database: Descubrieron un ser que no está ni vivo ni muerto y aseguran que podría cambiar el mundo
+2025-12-16 19:52:07,196 - INFO - Article already exists in database: Gastón Edul sufrió un accidente doméstico y reveló qué le pasó para que nadie lo repita: “Nunca separen la carne así”
+2025-12-16 19:52:07,196 - INFO - Article already exists in database: El exclusivo destino en los Alpes franceses que eligió Maxi López para una escapada con Daniela Christiansson
+2025-12-16 19:52:07,196 - INFO - Article already exists in database: Huevos rellenos: la receta “alocada” para hacer en Navidad y sorprender a la familia
+2025-12-16 19:52:07,196 - INFO - Article already exists in database: Qué es de la vida de Cary Elwes, el protagonista de La princesa prometida
+2025-12-16 19:52:07,197 - INFO - Article already exists in database: Jamie Campbell Bower: de su lucha contra las adicciones y un compromiso fallido con Lily Collins al éxito de Stranger Things
+2025-12-16 19:52:07,197 - INFO - Article already exists in database: De Guatemala a Venezuela: la lista de los países latinos con más migrantes deportados de EE.UU. en 2025
+2025-12-16 19:52:07,197 - INFO - Article already exists in database: De dólar a peso mexicano, hoy: tipo de cambio en vivo este martes 16 de diciembre
+2025-12-16 19:52:07,197 - INFO - Article already exists in database: “Claro que vale la pena el riesgo”. Tras la muerte su segundo elefante, el creador del santuario defiende su obra
+2025-12-16 19:52:07,197 - INFO - Article already exists in database: Condenaron a prisión perpetua a un joven que asesinó a su madre por codicia
+2025-12-16 19:52:07,197 - INFO - Article already exists in database: Ya hay cancelaciones y reprogramaciones: mañana arrancan las medidas de fuerza de los controladores aéreos que afectarán vuelos domésticos e internacionales
+2025-12-16 19:52:07,197 - INFO - Article already exists in database: Avanza el ICE en Florida: es dueño de una empresa de jardinería y lloró cuando los agentes se llevaron a sus empleados
+2025-12-16 19:52:07,198 - INFO - Article already exists in database: Cuándo se cobra el aguinaldo de diciembre 2025
+2025-12-16 19:52:07,198 - INFO - Article already exists in database: Kast propuso la creación de un corredor humanitario para devolver a los migrantes a sus países de origen
+2025-12-16 19:52:07,198 - INFO - Article already exists in database: Los gobernadores peronistas denuncian que Milei los discrimina y articulan una estrategia opositora
+2025-12-16 19:52:07,200 - INFO - Successfully inserted new article: Juicio por el caso Cuadernos: “Cristina Kirchner impartió directivas con el objeto de crear un mecanismo de recaudación de dinero ilícito" (ID: 162)
+2025-12-16 19:52:07,202 - INFO - Successfully inserted new article: La AFA tiene una red de empresas en EE.UU. y España para mover plata del sponsoreo de la Selección (ID: 163)
+2025-12-16 19:52:07,205 - INFO - Successfully inserted new article: Polémica por el allanamiento al canal de streaming Carnaval, donde buscaban autos de Toviggino (ID: 164)
+2025-12-16 19:52:07,205 - INFO - Article already exists in database: Intiman a la familia de Novelli a presentar un abogado en el caso $LIBRA: habían vaciado una caja de seguridad después del criptoescándalo
+2025-12-16 19:52:07,205 - INFO - Article already exists in database: Argentina denunció en la ONU la “desaparición forzada” del gendarme Nahuel Gallo, detenido ilegalmente en Venezuela
+2025-12-16 19:52:07,205 - INFO - Article already exists in database: Renunció el presidente de la Comisión Nacional de Energía Atómica: lo reemplazará Martín Porro
+2025-12-16 19:52:07,205 - INFO - Article already exists in database: La Corte designó conjueces para definir si reabre una causa de lavado contra Jorge Macri
+2025-12-16 19:52:07,206 - INFO - Article already exists in database: Con firmas de aliados en disidencia, el oficialismo consiguió dictamen del Presupuesto 2026 y buscará aprobarlo este miércoles en Diputados
+2025-12-16 19:52:07,206 - INFO - Article already exists in database: Javier Milei recibió al presidente electo de Chile José Antonio Kast: migrantes, minerales y el nombre de un funcionario clave en las conversaciones
+2025-12-16 19:52:07,206 - INFO - Article already exists in database: El Gobierno busca que el Senado apruebe la reforma laboral el 26 de diciembre junto al Presupuesto
+2025-12-16 19:52:07,208 - INFO - Successfully inserted new article: Otro auto encajado y un nuevo misterio en Chubut: tras el caso de los jubilados, ahora buscan a una policía que desapareció camino a una guardia (ID: 165)
+2025-12-16 19:52:07,211 - INFO - Successfully inserted new article: Dos patrulleros chocaron entre sí en medio de una persecución: hay cuatro policías heridos (ID: 166)
+2025-12-16 19:52:07,211 - INFO - Article already exists in database: Un año después, el mismo lugar: la foto del bombero donde ahora murió mientras apagaba un incendio
+2025-12-16 19:52:07,211 - INFO - Article already exists in database: Murió Kenya, la última elefanta en cautiverio que tenía la Argentina y había enviado a un santuario en Brasil
+2025-12-16 19:52:07,211 - INFO - Article already exists in database: Tragedia en la Costanera: un joven se metió al agua con cinco chicos y murió ahogado
+2025-12-16 19:52:07,211 - INFO - Article already exists in database: Quién era Matías Di Paolo, el bombero que murió atropellado cuando apagaba un incendio en El Palomar
+2025-12-16 19:52:07,211 - INFO - Article already exists in database: Mar del Plata: un motociclista voló por el aire tras ser atropellado por un auto que cruzó el semáforo en rojo
+2025-12-16 19:52:07,212 - INFO - Article already exists in database: En vacaciones, Genios invita a los chicos a la Escuela de Monstruos
+2025-12-16 19:52:07,212 - INFO - Article already exists in database: Escándalo en Aeroparque: bajaron de un avión a un grupo de turistas borrachos que provocaban disturbios
+2025-12-16 19:52:07,212 - INFO - Article already exists in database: Echaron a la policía que hacía videos hot con el uniforme por comportamiento contrario "a  la ética y el decoro"
+2025-12-16 19:52:07,212 - INFO - Saved 44 new articles to database, 76 duplicates skipped
+2025-12-16 19:52:38,887 - INFO - Connected to PostgreSQL database
+2025-12-16 19:52:38,887 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-16 19:52:39,483 - INFO - Found 100 articles from la_nacion
+2025-12-16 19:52:39,483 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-16 19:52:39,570 - INFO - Found 10 articles from clarin_politica
+2025-12-16 19:52:39,570 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-16 19:52:39,662 - INFO - Found 10 articles from clarin_sociedad
+2025-12-16 19:52:39,663 - INFO - Total articles crawled: 120
+2025-12-16 19:52:39,665 - INFO - Article already exists in database: Faustino Oro: el pequeño genio que quiere alcanzar la cima del ajedrez mundial
+2025-12-16 19:52:39,665 - INFO - Article already exists in database: Reforma laboral: en qué consiste el proyecto de Milei y cómo sigue el debate, este lunes 15
+2025-12-16 19:52:39,666 - INFO - Article already exists in database: La recibieron al grito de “te amamos” y estuvo nueve días en la cárcel: a diez años de Moria Casán presa en Paraguay
+2025-12-16 19:52:39,666 - INFO - Article already exists in database: Jefe del ente recaudador: las causas judiciales de Andrés Vázquez, el nuevo titular de ARCA
+2025-12-16 19:52:39,666 - INFO - Article already exists in database: Javier Milei, en vivo: las últimas medidas del Gobierno
+2025-12-16 19:52:39,666 - INFO - Article already exists in database: Video: una avioneta intentó aterrizar de emergencia y se estrelló contra un depósito
+2025-12-16 19:52:39,666 - INFO - Article already exists in database: El descargo de Sofía Gonet tras la polémica de los chats con Homero Pettinato
+2025-12-16 19:52:39,667 - INFO - Article already exists in database: Cuadernos de las Coimas: las amenazas denunciadas por los empresarios que admitieron los pagos
+2025-12-16 19:52:39,667 - INFO - Article already exists in database: ¿Cuáles son los principales puntos de la reforma laboral presentada por Milei?
+2025-12-16 19:52:39,667 - INFO - Article already exists in database: Son argentinos arrancaron con su proyecto hace un año y ya facturan $80 millones por mes
+2025-12-16 19:52:39,667 - INFO - Article already exists in database: El “Corolario Trump” a la luz de la irrelevancia latinoamericana
+2025-12-16 19:52:39,667 - INFO - Article already exists in database: HB 253: el consejo de la Policía de Florida que no deja dudas sobre cómo evitar multas por las placas de los autos
+2025-12-16 19:52:39,667 - INFO - Article already exists in database: Lanzaron el ranking de las mejores galletitas del mundo y la Argentina logró llegar al podio con su producto estrella
+2025-12-16 19:52:39,667 - INFO - Article already exists in database: “Quedaron como un colador”: una intensa granizada causó daños millonarios en viveros cítricos y viñedos de Entre Ríos
+2025-12-16 19:52:39,668 - INFO - Article already exists in database: La jefa de gabinete de Trump habló de todo en una explosiva entrevista y dijo que el presidente tiene “personalidad de alcohólico”
+2025-12-16 19:52:39,668 - INFO - Article already exists in database: La película Belén, candidata por la Argentina, sigue en carrera por el Oscar internacional
+2025-12-16 19:52:39,668 - INFO - Article already exists in database: Noticias de Florida hoy, en vivo: el hallazgo de una mujer desaparecida hace 40 años y otras novedades este martes 16 de diciembre
+2025-12-16 19:52:39,668 - INFO - Article already exists in database: Nueva York demanda a UPS por falta de pago a miles de empleados: “Jornadas brutales en el frío por los paquetes navideños”
+2025-12-16 19:52:39,668 - INFO - Article already exists in database: Lanús: un empleado de una hamburguesería frenó a trompadas a un ladrón en fuga y evitó el robo de una bicicleta
+2025-12-16 19:52:39,668 - INFO - Article already exists in database: Portazo para Gavin Newsom: la compañía que abandona California y por la que podría subir el precio de la gasolina
+2025-12-16 19:52:39,668 - INFO - Article already exists in database: Insólito: le dieron el premio al MVP de la final de polo de Palermo al jugador equivocado y hay revuelo
+2025-12-16 19:52:39,669 - INFO - Article already exists in database: Caputo recibió a la UIA en medio de la preocupación de los industriales por la caída en la actividad y la ola importadora
+2025-12-16 19:52:39,669 - INFO - Article already exists in database: Opinión. Modernización laboral: una oportunidad histórica para el campo argentino
+2025-12-16 19:52:39,669 - INFO - Article already exists in database: Los cinco rituales que tenés que hacer en Año Nuevo para atraer la prosperidad y la buena suerte
+2025-12-16 19:52:39,669 - INFO - Article already exists in database: “Estaba el saco roto”: por qué YPF quiere un socio para su negocio de agro
+2025-12-16 19:52:39,669 - INFO - Article already exists in database: Tragedia en Colombia: un micro escolar cayó por un precipicio y murieron 17 adolescentes
+2025-12-16 19:52:39,669 - INFO - Article already exists in database: Alerta por la “súper gripe” en Reino Unido: una patóloga advirtió que el brote llegará a la Argentina
+2025-12-16 19:52:39,669 - INFO - Article already exists in database: Un cardiólogo explicó por qué hay más infartos agudos, como el de Levinton: “No sentirte estable es un factor de riesgo”
+2025-12-16 19:52:39,670 - INFO - Article already exists in database: Para amateurs: cómo hacer carne desmechada y renovar el menú navideño
+2025-12-16 19:52:39,670 - INFO - Article already exists in database: El único estudio que ayuda a detectar con anticipación el cáncer de pulmón, según especialista
+2025-12-16 19:52:39,670 - INFO - Article already exists in database: Cambió el pronóstico: cuándo llueve en Buenos Aires, según el SMN
+2025-12-16 19:52:39,670 - INFO - Article already exists in database: Qué pasa si envío un documento al Uscis con una foto tomada hace más de tres años: últimas actualizaciones de migración
+2025-12-16 19:52:39,670 - INFO - Article already exists in database: Es uno de los destinos más elegidos por los argentinos y tiene una opción all inclusive sin habitaciones
+2025-12-16 19:52:39,670 - INFO - Article already exists in database: Es hondureña, fue a tramitar su permiso de trabajo y terminó deportada: el ICE la separó de su bebé en plena cita
+2025-12-16 19:52:39,670 - INFO - Article already exists in database: Por qué Surinam podría ser eliminado del Mundial 2026 y qué selección latina lo reemplazaría
+2025-12-16 19:52:39,670 - INFO - Article already exists in database: Era un alumno ejemplar en Florida, pero el ICE lo deportó a Honduras por manejar el auto de un migrante indocumentado
+2025-12-16 19:52:39,671 - INFO - Article already exists in database: EE.UU. designó como “terrorista” al Clan del Golfo, el principal cartel de Colombia
+2025-12-16 19:52:39,671 - INFO - Article already exists in database: El grupo que estaba detrás del supuesto atentado terrorista frustrado en Los Ángeles por el FBI
+2025-12-16 19:52:39,671 - INFO - Article already exists in database: Renunció el titular de la Comisión Nacional de Energía Atómica: el Gobierno ya designó a su reemplazante
+2025-12-16 19:52:39,671 - INFO - Article already exists in database: Magario renunció a la banca de diputada que ganó en septiembre y la reemplaza una aliada del intendente Secco
+2025-12-16 19:52:39,671 - INFO - Article already exists in database: Descubren una escalera subterránea que conduce a la “Pompeya perdida” donde los romanos hacían fiestas privadas
+2025-12-16 19:52:39,671 - INFO - Article already exists in database: Un custodio de Milei apareció muerto con un tiro en la cabeza en la Quinta de Olivos
+2025-12-16 19:52:39,671 - INFO - Article already exists in database: “El sacrificio de una vida”: un productor denunció el faltante de más de 100 vacunos valuados en $145 millones
+2025-12-16 19:52:39,672 - INFO - Article already exists in database: La crisis peronista: el kirchnerismo suma a Zamora, bautiza “Popular” al nuevo interbloque en el Senado y ya hay polémica interna
+2025-12-16 19:52:39,672 - INFO - Article already exists in database: Reacción inicial: subió el dólar y el riesgo país perforó los 600 puntos tras los anuncios
+2025-12-16 19:52:39,672 - INFO - Article already exists in database: Vuelco inesperado en el caso de una niña que desapareció hace 40 años: la hallaron viva en Florida y detuvieron a su madre
+2025-12-16 19:52:39,672 - INFO - Article already exists in database: Cuántos años tiene Bettina Anderson, la prometida de Donald Trump Jr.
+2025-12-16 19:52:39,672 - INFO - Article already exists in database: Qué dice la carta que dejó el custodio hallado muerto en la Quinta de Olivos
+2025-12-16 19:52:39,672 - INFO - Article already exists in database: “Los números no cierran”: frigoríficos exportadores adelantaron vacaciones y frenaron la faena
+2025-12-16 19:52:39,672 - INFO - Article already exists in database: Trump amplía la lista de países con prohibición de viaje a EE.UU. y les cierra la entrada al país a los palestinos
+2025-12-16 19:52:39,673 - INFO - Article already exists in database: El video del momento en que una réplica de la Estatua de la Libertad se desplomó en Brasil
+2025-12-16 19:52:39,673 - INFO - Article already exists in database: Hallazgo en el Triángulo de las Bermudas: descubren una enorme anomalía que desafía todas las teorías
+2025-12-16 19:52:39,673 - INFO - Article already exists in database: Abogados advierten los riesgos que corren los inmigrantes en EE.UU. que deciden tomar vuelos en Navidad
+2025-12-16 19:52:39,673 - INFO - Article already exists in database: Juan Carlos “Toti” Pasman conducirá la segunda mañana de La Red
+2025-12-16 19:52:39,673 - INFO - Article already exists in database: El boom de la técnica que potencia el sabor y la terneza de la carne: cómo la aplican las parrillas de Buenos Aires
+2025-12-16 19:52:39,673 - INFO - Article already exists in database: La China Suárez compartió una salida con Icardi en Turquía y generó polémica con su look
+2025-12-16 19:52:39,673 - INFO - Article already exists in database: Cinco mejores frutas para reducir el hígado graso de forma natural
+2025-12-16 19:52:39,674 - INFO - Article already exists in database: A cuánto cotizó el dólar este martes 16 de diciembre
+2025-12-16 19:52:39,674 - INFO - Article already exists in database: De quién es la plata de Chiqui Tapia
+2025-12-16 19:52:39,674 - INFO - Article already exists in database: ¿Cuál es el precio de alquiler de una casa de verano por día a menos de 50km de Caba?
+2025-12-16 19:52:39,674 - INFO - Article already exists in database: No son las Cataratas de Iguazú: el tesoro natural más salvaje de Misiones
+2025-12-16 19:52:39,674 - INFO - Article already exists in database: Para mayores de 60: estos son los 5 mejores alimentos para cuidar su cerebro y memoria
+2025-12-16 19:52:39,674 - INFO - Article already exists in database: Cuándo será el próximo eclipse solar total que llevará al mundo a oscurecerse por seis minutos
+2025-12-16 19:52:39,674 - INFO - Article already exists in database: Video: así fue la chilena que ganó el Premio Puskas como mejor gol y que fue hecha por un argentino
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: Es venezolana, perdió el TPS y fue detenida por el ICE en Florida cuando iba a trabajar: ahora la llevaron a Texas
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: “Hay chicos atrapados por las apuestas”. Crearon un plan para evitar que más adolescentes caigan en el juego online
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: El emotivo tatuaje que Nico Vázquez se hizo en honor a su hermano
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: Un grupo de padres protagonizó una violenta pelea en un partido de fútbol infantil en Lanús
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: ¿Cuánta energía consumen las luces de Navidad y cómo impactan en la factura?
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: El efecto en los riñones de comer kéfir todos los días
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: Hasta cuándo puede mantenerse la carne en el freezer sin que se pudra
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: Jennifer Aniston lo sumó después de los 50 años y es clave para envejecer con vitalidad: el hábito a tener en cuenta
+2025-12-16 19:52:39,675 - INFO - Article already exists in database: No se acordaba cómo se conocieron pero su trágica historia lo marcó: Pipo Cipolatti y el amor que lo atravesó para siempre
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: Homero Pettinato rompió el silencio sobre los chats explosivos con Sofía Gonet
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: La historia de superación de Alan Lez: de casi ganar La Voz Argentina a actuar en el show de Lali Espósito en Vélez
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: La historia de Keiko, la orca que protagonizó Liberen a Willy, pero no tuvo el final feliz de la película
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: No fue Dibu esta vez: quién ganó el premio The Best a mejor arquero
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: De no creer: la rutina visual de un jugador para activar las neuronas antes del partido que da la vuelta al mundo
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: Acertijo visual: detectá el error en la imagen en tan solo 15 segundos
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: Fergie se reunió con los Black Eyed Peas tras ocho años, emocionó a los fans y revolucionó las redes
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: El drama de Emiliano Pinsón en medio de su tratamiento contra el Parkinson: por qué no puede volver al país
+2025-12-16 19:52:39,676 - INFO - Article already exists in database: Este es el hallazgo arqueológico del año
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: Las fotos íntimas de Julián Álvarez y Emilia Ferrero en la recta final del embarazo
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: Sufrió un terrible accidente cuando era un bebé, los médicos pronosticaron lo peor pero se equivocaron: hoy brilla e ilusiona a todos
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: Fue querido por todos, marcó una era y ahora que se retiró brilla en el Bailando italiano
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: Descubrieron un ser que no está ni vivo ni muerto y aseguran que podría cambiar el mundo
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: Gastón Edul sufrió un accidente doméstico y reveló qué le pasó para que nadie lo repita: “Nunca separen la carne así”
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: El exclusivo destino en los Alpes franceses que eligió Maxi López para una escapada con Daniela Christiansson
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: Huevos rellenos: la receta “alocada” para hacer en Navidad y sorprender a la familia
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: Qué es de la vida de Cary Elwes, el protagonista de La princesa prometida
+2025-12-16 19:52:39,677 - INFO - Article already exists in database: Jamie Campbell Bower: de su lucha contra las adicciones y un compromiso fallido con Lily Collins al éxito de Stranger Things
+2025-12-16 19:52:39,678 - INFO - Article already exists in database: De Guatemala a Venezuela: la lista de los países latinos con más migrantes deportados de EE.UU. en 2025
+2025-12-16 19:52:39,678 - INFO - Article already exists in database: De dólar a peso mexicano, hoy: tipo de cambio en vivo este martes 16 de diciembre
+2025-12-16 19:52:39,678 - INFO - Article already exists in database: “Claro que vale la pena el riesgo”. Tras la muerte su segundo elefante, el creador del santuario defiende su obra
+2025-12-16 19:52:39,678 - INFO - Article already exists in database: Condenaron a prisión perpetua a un joven que asesinó a su madre por codicia
+2025-12-16 19:52:39,678 - INFO - Article already exists in database: Ya hay cancelaciones y reprogramaciones: mañana arrancan las medidas de fuerza de los controladores aéreos que afectarán vuelos domésticos e internacionales
+2025-12-16 19:52:39,678 - INFO - Article already exists in database: Avanza el ICE en Florida: es dueño de una empresa de jardinería y lloró cuando los agentes se llevaron a sus empleados
+2025-12-16 19:52:39,678 - INFO - Article already exists in database: Cuándo se cobra el aguinaldo de diciembre 2025
+2025-12-16 19:52:39,679 - INFO - Article already exists in database: Kast propuso la creación de un corredor humanitario para devolver a los migrantes a sus países de origen
+2025-12-16 19:52:39,679 - INFO - Article already exists in database: Los gobernadores peronistas denuncian que Milei los discrimina y articulan una estrategia opositora
+2025-12-16 19:52:39,679 - INFO - Article already exists in database: Juicio por el caso Cuadernos: “Cristina Kirchner impartió directivas con el objeto de crear un mecanismo de recaudación de dinero ilícito"
+2025-12-16 19:52:39,679 - INFO - Article already exists in database: La AFA tiene una red de empresas en EE.UU. y España para mover plata del sponsoreo de la Selección
+2025-12-16 19:52:39,679 - INFO - Article already exists in database: Polémica por el allanamiento al canal de streaming Carnaval, donde buscaban autos de Toviggino
+2025-12-16 19:52:39,679 - INFO - Article already exists in database: Intiman a la familia de Novelli a presentar un abogado en el caso $LIBRA: habían vaciado una caja de seguridad después del criptoescándalo
+2025-12-16 19:52:39,679 - INFO - Article already exists in database: Argentina denunció en la ONU la “desaparición forzada” del gendarme Nahuel Gallo, detenido ilegalmente en Venezuela
+2025-12-16 19:52:39,680 - INFO - Article already exists in database: Renunció el presidente de la Comisión Nacional de Energía Atómica: lo reemplazará Martín Porro
+2025-12-16 19:52:39,680 - INFO - Article already exists in database: La Corte designó conjueces para definir si reabre una causa de lavado contra Jorge Macri
+2025-12-16 19:52:39,680 - INFO - Article already exists in database: Con firmas de aliados en disidencia, el oficialismo consiguió dictamen del Presupuesto 2026 y buscará aprobarlo este miércoles en Diputados
+2025-12-16 19:52:39,680 - INFO - Article already exists in database: Javier Milei recibió al presidente electo de Chile José Antonio Kast: migrantes, minerales y el nombre de un funcionario clave en las conversaciones
+2025-12-16 19:52:39,680 - INFO - Article already exists in database: El Gobierno busca que el Senado apruebe la reforma laboral el 26 de diciembre junto al Presupuesto
+2025-12-16 19:52:39,680 - INFO - Article already exists in database: Otro auto encajado y un nuevo misterio en Chubut: tras el caso de los jubilados, ahora buscan a una policía que desapareció camino a una guardia
+2025-12-16 19:52:39,680 - INFO - Article already exists in database: Dos patrulleros chocaron entre sí en medio de una persecución: hay cuatro policías heridos
+2025-12-16 19:52:39,681 - INFO - Article already exists in database: Un año después, el mismo lugar: la foto del bombero donde ahora murió mientras apagaba un incendio
+2025-12-16 19:52:39,681 - INFO - Article already exists in database: Murió Kenya, la última elefanta en cautiverio que tenía la Argentina y había enviado a un santuario en Brasil
+2025-12-16 19:52:39,681 - INFO - Article already exists in database: Tragedia en la Costanera: un joven se metió al agua con cinco chicos y murió ahogado
+2025-12-16 19:52:39,681 - INFO - Article already exists in database: Quién era Matías Di Paolo, el bombero que murió atropellado cuando apagaba un incendio en El Palomar
+2025-12-16 19:52:39,681 - INFO - Article already exists in database: Mar del Plata: un motociclista voló por el aire tras ser atropellado por un auto que cruzó el semáforo en rojo
+2025-12-16 19:52:39,681 - INFO - Article already exists in database: En vacaciones, Genios invita a los chicos a la Escuela de Monstruos
+2025-12-16 19:52:39,682 - INFO - Article already exists in database: Escándalo en Aeroparque: bajaron de un avión a un grupo de turistas borrachos que provocaban disturbios
+2025-12-16 19:52:39,682 - INFO - Article already exists in database: Echaron a la policía que hacía videos hot con el uniforme por comportamiento contrario "a  la ética y el decoro"
+2025-12-16 19:52:39,682 - INFO - Saved 0 new articles to database, 120 duplicates skipped
+2025-12-16 21:27:09,368 - INFO - Connected to PostgreSQL database
+2025-12-16 21:27:09,368 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-16 21:27:11,886 - INFO - Found 100 articles from la_nacion
+2025-12-16 21:27:11,886 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-16 21:27:12,063 - INFO - Found 10 articles from clarin_politica
+2025-12-16 21:27:12,063 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-16 21:27:12,194 - INFO - Found 10 articles from clarin_sociedad
+2025-12-16 21:27:12,195 - INFO - Total articles crawled: 120
+2025-12-16 21:27:12,197 - INFO - Article already exists in database: Faustino Oro: el pequeño genio que quiere alcanzar la cima del ajedrez mundial
+2025-12-16 21:27:12,219 - INFO - Successfully inserted new article: Donald Trump anunció que ordenará bloquear todos los “buques petroleros sancionados” que se dirijan a Venezuela (ID: 167)
+2025-12-16 21:27:12,224 - INFO - Successfully inserted new article: Claudio “Chiqui” Tapia tuvo la foto que buscaba en Qatar: posó con Gianni Infantino y Alejandro Domínguez (ID: 168)
+2025-12-16 21:27:12,226 - INFO - Successfully inserted new article: Juicio laboral histórico en el deporte: PSG deberá pagarle € 61 millones a Mbappé (que quería 263) (ID: 169)
+2025-12-16 21:27:12,228 - INFO - Successfully inserted new article: Ron DeSantis apoya esta medida de Donald Trump que afecta a familias migrantes: “Fin a esta locura” (ID: 170)
+2025-12-16 21:27:12,229 - INFO - Article already exists in database: Noticias de Florida hoy, en vivo: el hallazgo de una mujer desaparecida hace 40 años y otras novedades este martes 16 de diciembre
+2025-12-16 21:27:12,229 - INFO - Article already exists in database: Abre paso al salmón: Tierra del Fuego aprobó una nueva ley de acuicultura y proyectan inversiones por hasta US$600 millones
+2025-12-16 21:27:12,231 - INFO - Successfully inserted new article: Cómo es PN7, la cuasi-luna “oculta” que acompaña a la Tierra desde 1965 (ID: 171)
+2025-12-16 21:27:12,231 - INFO - Article already exists in database: Javier Milei, en vivo: las últimas medidas del Gobierno
+2025-12-16 21:27:12,234 - INFO - Successfully inserted new article: Fentanilo adulterado: nueva marcha de familiares de los pacientes fallecidos (ID: 172)
+2025-12-16 21:27:12,234 - INFO - Article already exists in database: “Claro que vale la pena el riesgo”. Tras la muerte su segundo elefante, el creador del santuario defiende su obra
+2025-12-16 21:27:12,238 - INFO - Successfully inserted new article: ¿Adiós a la Navidad blanca?: el cambio drástico en la corriente en chorro que dejaría sin nieve a Chicago (ID: 173)
+2025-12-16 21:27:12,240 - INFO - Successfully inserted new article: Faustino Oro logró la segunda norma de gran maestro y está en carrera por el récord mundial de precocidad (ID: 174)
+2025-12-16 21:27:12,243 - INFO - Successfully inserted new article: Del Nilo a La Rural: un recorrido inmersivo por los secretos de la pirámide de Keops (ID: 175)
+2025-12-16 21:27:12,245 - INFO - Successfully inserted new article: “Motosierra contra los trabajadores”: alerta del gremio del INTA por la situación laboral y el posible cierre de agencias y venta de miles de hectáreas (ID: 176)
+2025-12-16 21:27:12,247 - INFO - Successfully inserted new article: Según la IA: cuáles son las posibilidades de ganar el premio mayor del Powerball y cuántos boletos hay que comprar (ID: 177)
+2025-12-16 21:27:12,249 - INFO - Successfully inserted new article: Cuatro planes para disfrutar el verano en la Ciudad (ID: 178)
+2025-12-16 21:27:12,250 - INFO - Article already exists in database: Un cardiólogo explicó por qué hay más infartos agudos, como el de Levinton: “No sentirte estable es un factor de riesgo”
+2025-12-16 21:27:12,252 - INFO - Successfully inserted new article: Evasión y servicios de inteligencia en la nueva AFIP (ID: 179)
+2025-12-16 21:27:12,255 - INFO - Successfully inserted new article: Alejandro Garnacho marcó un doblete en la victoria de Chelsea sobre Cardiff y cortó la mala racha (ID: 180)
+2025-12-16 21:27:12,255 - INFO - Article already exists in database: El único estudio que ayuda a detectar con anticipación el cáncer de pulmón, según especialista
+2025-12-16 21:27:12,255 - INFO - Article already exists in database: Alerta por la “súper gripe” en Reino Unido: una patóloga advirtió que el brote llegará a la Argentina
+2025-12-16 21:27:12,257 - INFO - Successfully inserted new article: Desde paracetamol hasta Viagra: hallan 16 medicamentos en el Río de la Plata y alertan sobre sus efectos ambientales (ID: 181)
+2025-12-16 21:27:12,259 - INFO - Successfully inserted new article: La nueva ley sobre regulaciones con la IA anunciada por Ron DeSantis en Florida (ID: 182)
+2025-12-16 21:27:12,259 - INFO - Article already exists in database: Cambió el pronóstico: cuándo llueve en Buenos Aires, según el SMN
+2025-12-16 21:27:12,261 - INFO - Successfully inserted new article: Perú: un cantante se electrocutó durante un show en vivo en Lima y sufrió quemaduras (ID: 183)
+2025-12-16 21:27:12,262 - INFO - Article already exists in database: Tragedia en Colombia: un micro escolar cayó por un precipicio y murieron 17 adolescentes
+2025-12-16 21:27:12,264 - INFO - Successfully inserted new article: El 250° aniversario de Jane Austen se celebró con baile en la embajada británica (ID: 184)
+2025-12-16 21:27:12,264 - INFO - Article already exists in database: Reforma laboral: en qué consiste el proyecto de Milei y cómo sigue el debate, este lunes 15
+2025-12-16 21:27:12,264 - INFO - Article already exists in database: La recibieron al grito de “te amamos” y estuvo nueve días en la cárcel: a diez años de Moria Casán presa en Paraguay
+2025-12-16 21:27:12,264 - INFO - Article already exists in database: Jefe del ente recaudador: las causas judiciales de Andrés Vázquez, el nuevo titular de ARCA
+2025-12-16 21:27:12,264 - INFO - Article already exists in database: Video: una avioneta intentó aterrizar de emergencia y se estrelló contra un depósito
+2025-12-16 21:27:12,264 - INFO - Article already exists in database: El descargo de Sofía Gonet tras la polémica de los chats con Homero Pettinato
+2025-12-16 21:27:12,264 - INFO - Article already exists in database: Cuadernos de las Coimas: las amenazas denunciadas por los empresarios que admitieron los pagos
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: ¿Cuáles son los principales puntos de la reforma laboral presentada por Milei?
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: Son argentinos arrancaron con su proyecto hace un año y ya facturan $80 millones por mes
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: El “Corolario Trump” a la luz de la irrelevancia latinoamericana
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: HB 253: el consejo de la Policía de Florida que no deja dudas sobre cómo evitar multas por las placas de los autos
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: Lanzaron el ranking de las mejores galletitas del mundo y la Argentina logró llegar al podio con su producto estrella
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: “Quedaron como un colador”: una intensa granizada causó daños millonarios en viveros cítricos y viñedos de Entre Ríos
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: La jefa de gabinete de Trump habló de todo en una explosiva entrevista y dijo que el presidente tiene “personalidad de alcohólico”
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: La película Belén, candidata por la Argentina, sigue en carrera por el Oscar internacional
+2025-12-16 21:27:12,265 - INFO - Article already exists in database: Nueva York demanda a UPS por falta de pago a miles de empleados: “Jornadas brutales en el frío por los paquetes navideños”
+2025-12-16 21:27:12,266 - INFO - Article already exists in database: Lanús: un empleado de una hamburguesería frenó a trompadas a un ladrón en fuga y evitó el robo de una bicicleta
+2025-12-16 21:27:12,266 - INFO - Article already exists in database: Portazo para Gavin Newsom: la compañía que abandona California y por la que podría subir el precio de la gasolina
+2025-12-16 21:27:12,266 - INFO - Article already exists in database: Insólito: le dieron el premio al MVP de la final de polo de Palermo al jugador equivocado y hay revuelo
+2025-12-16 21:27:12,266 - INFO - Article already exists in database: Caputo recibió a la UIA en medio de la preocupación de los industriales por la caída en la actividad y la ola importadora
+2025-12-16 21:27:12,266 - INFO - Article already exists in database: Opinión. Modernización laboral: una oportunidad histórica para el campo argentino
+2025-12-16 21:27:12,266 - INFO - Article already exists in database: Los cinco rituales que tenés que hacer en Año Nuevo para atraer la prosperidad y la buena suerte
+2025-12-16 21:27:12,266 - INFO - Article already exists in database: “Estaba el saco roto”: por qué YPF quiere un socio para su negocio de agro
+2025-12-16 21:27:12,266 - INFO - Article already exists in database: Para amateurs: cómo hacer carne desmechada y renovar el menú navideño
+2025-12-16 21:27:12,267 - INFO - Article already exists in database: Qué pasa si envío un documento al Uscis con una foto tomada hace más de tres años: últimas actualizaciones de migración
+2025-12-16 21:27:12,267 - INFO - Article already exists in database: Es uno de los destinos más elegidos por los argentinos y tiene una opción all inclusive sin habitaciones
+2025-12-16 21:27:12,267 - INFO - Article already exists in database: Es hondureña, fue a tramitar su permiso de trabajo y terminó deportada: el ICE la separó de su bebé en plena cita
+2025-12-16 21:27:12,267 - INFO - Article already exists in database: Por qué Surinam podría ser eliminado del Mundial 2026 y qué selección latina lo reemplazaría
+2025-12-16 21:27:12,268 - INFO - Article already exists in database: Era un alumno ejemplar en Florida, pero el ICE lo deportó a Honduras por manejar el auto de un migrante indocumentado
+2025-12-16 21:27:12,268 - INFO - Article already exists in database: EE.UU. designó como “terrorista” al Clan del Golfo, el principal cartel de Colombia
+2025-12-16 21:27:12,268 - INFO - Article already exists in database: El grupo que estaba detrás del supuesto atentado terrorista frustrado en Los Ángeles por el FBI
+2025-12-16 21:27:12,268 - INFO - Article already exists in database: Renunció el titular de la Comisión Nacional de Energía Atómica: el Gobierno ya designó a su reemplazante
+2025-12-16 21:27:12,268 - INFO - Article already exists in database: Magario renunció a la banca de diputada que ganó en septiembre y la reemplaza una aliada del intendente Secco
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: Descubren una escalera subterránea que conduce a la “Pompeya perdida” donde los romanos hacían fiestas privadas
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: Un custodio de Milei apareció muerto con un tiro en la cabeza en la Quinta de Olivos
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: “El sacrificio de una vida”: un productor denunció el faltante de más de 100 vacunos valuados en $145 millones
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: La crisis peronista: el kirchnerismo suma a Zamora, bautiza “Popular” al nuevo interbloque en el Senado y ya hay polémica interna
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: Reacción inicial: subió el dólar y el riesgo país perforó los 600 puntos tras los anuncios
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: Vuelco inesperado en el caso de una niña que desapareció hace 40 años: la hallaron viva en Florida y detuvieron a su madre
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: Cuántos años tiene Bettina Anderson, la prometida de Donald Trump Jr.
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: Qué dice la carta que dejó el custodio hallado muerto en la Quinta de Olivos
+2025-12-16 21:27:12,269 - INFO - Article already exists in database: “Los números no cierran”: frigoríficos exportadores adelantaron vacaciones y frenaron la faena
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: Trump amplía la lista de países con prohibición de viaje a EE.UU. y les cierra la entrada al país a los palestinos
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: El video del momento en que una réplica de la Estatua de la Libertad se desplomó en Brasil
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: Hallazgo en el Triángulo de las Bermudas: descubren una enorme anomalía que desafía todas las teorías
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: Abogados advierten los riesgos que corren los inmigrantes en EE.UU. que deciden tomar vuelos en Navidad
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: Juan Carlos “Toti” Pasman conducirá la segunda mañana de La Red
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: El boom de la técnica que potencia el sabor y la terneza de la carne: cómo la aplican las parrillas de Buenos Aires
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: La China Suárez compartió una salida con Icardi en Turquía y generó polémica con su look
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: Cinco mejores frutas para reducir el hígado graso de forma natural
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: A cuánto cotizó el dólar este martes 16 de diciembre
+2025-12-16 21:27:12,270 - INFO - Article already exists in database: De quién es la plata de Chiqui Tapia
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: ¿Cuál es el precio de alquiler de una casa de verano por día a menos de 50km de Caba?
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: No son las Cataratas de Iguazú: el tesoro natural más salvaje de Misiones
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: Para mayores de 60: estos son los 5 mejores alimentos para cuidar su cerebro y memoria
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: Cuándo será el próximo eclipse solar total que llevará al mundo a oscurecerse por seis minutos
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: Video: así fue la chilena que ganó el Premio Puskas como mejor gol y que fue hecha por un argentino
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: Es venezolana, perdió el TPS y fue detenida por el ICE en Florida cuando iba a trabajar: ahora la llevaron a Texas
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: “Hay chicos atrapados por las apuestas”. Crearon un plan para evitar que más adolescentes caigan en el juego online
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: El emotivo tatuaje que Nico Vázquez se hizo en honor a su hermano
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: Un grupo de padres protagonizó una violenta pelea en un partido de fútbol infantil en Lanús
+2025-12-16 21:27:12,271 - INFO - Article already exists in database: ¿Cuánta energía consumen las luces de Navidad y cómo impactan en la factura?
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: El efecto en los riñones de comer kéfir todos los días
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: Hasta cuándo puede mantenerse la carne en el freezer sin que se pudra
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: Jennifer Aniston lo sumó después de los 50 años y es clave para envejecer con vitalidad: el hábito a tener en cuenta
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: No se acordaba cómo se conocieron pero su trágica historia lo marcó: Pipo Cipolatti y el amor que lo atravesó para siempre
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: Homero Pettinato rompió el silencio sobre los chats explosivos con Sofía Gonet
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: La historia de superación de Alan Lez: de casi ganar La Voz Argentina a actuar en el show de Lali Espósito en Vélez
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: La historia de Keiko, la orca que protagonizó Liberen a Willy, pero no tuvo el final feliz de la película
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: No fue Dibu esta vez: quién ganó el premio The Best a mejor arquero
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: De no creer: la rutina visual de un jugador para activar las neuronas antes del partido que da la vuelta al mundo
+2025-12-16 21:27:12,272 - INFO - Article already exists in database: Acertijo visual: detectá el error en la imagen en tan solo 15 segundos
+2025-12-16 21:27:12,273 - INFO - Article already exists in database: Fergie se reunió con los Black Eyed Peas tras ocho años, emocionó a los fans y revolucionó las redes
+2025-12-16 21:27:12,275 - INFO - Successfully inserted new article: Verónica Magario renuncia a su banca de diputada para seguir como vicegobernadora de Axel Kicillof (ID: 185)
+2025-12-16 21:27:12,277 - INFO - Successfully inserted new article: Deudas económicas y una mención sobre el Ejército: la carta de despedida del soldado que apareció muerto en la Quinta de Olivos (ID: 186)
+2025-12-16 21:27:12,279 - INFO - Successfully inserted new article: El Gobierno dice que los paros de los controladores para las Fiestas son ilegítimos y advierten sobre un impacto en los vuelos mayor al anunciado (ID: 187)
+2025-12-16 21:27:12,279 - INFO - Article already exists in database: Juicio por el caso Cuadernos: “Cristina Kirchner impartió directivas con el objeto de crear un mecanismo de recaudación de dinero ilícito"
+2025-12-16 21:27:12,280 - INFO - Article already exists in database: La AFA tiene una red de empresas en EE.UU. y España para mover plata del sponsoreo de la Selección
+2025-12-16 21:27:12,280 - INFO - Article already exists in database: Polémica por el allanamiento al canal de streaming Carnaval, donde buscaban autos de Toviggino
+2025-12-16 21:27:12,280 - INFO - Article already exists in database: Intiman a la familia de Novelli a presentar un abogado en el caso $LIBRA: habían vaciado una caja de seguridad después del criptoescándalo
+2025-12-16 21:27:12,280 - INFO - Article already exists in database: Argentina denunció en la ONU la “desaparición forzada” del gendarme Nahuel Gallo, detenido ilegalmente en Venezuela
+2025-12-16 21:27:12,280 - INFO - Article already exists in database: Renunció el presidente de la Comisión Nacional de Energía Atómica: lo reemplazará Martín Porro
+2025-12-16 21:27:12,280 - INFO - Article already exists in database: La Corte designó conjueces para definir si reabre una causa de lavado contra Jorge Macri
+2025-12-16 21:27:12,282 - INFO - Successfully inserted new article: Quién es María José San Martín, la policía de 25 años que desapareció en una tormenta de arena en Chubut (ID: 188)
+2025-12-16 21:27:12,284 - INFO - Successfully inserted new article: Alerta por cocaína adulterada: dos muertos y un internado en terapia intensiva en Neuquén (ID: 189)
+2025-12-16 21:27:12,285 - INFO - Article already exists in database: Otro auto encajado y un nuevo misterio en Chubut: tras el caso de los jubilados, ahora buscan a una policía que desapareció camino a una guardia
+2025-12-16 21:27:12,285 - INFO - Article already exists in database: Dos patrulleros chocaron entre sí en medio de una persecución: hay cuatro policías heridos
+2025-12-16 21:27:12,285 - INFO - Article already exists in database: Un año después, el mismo lugar: la foto del bombero donde ahora murió mientras apagaba un incendio
+2025-12-16 21:27:12,285 - INFO - Article already exists in database: Murió Kenya, la última elefanta en cautiverio que tenía la Argentina y había enviado a un santuario en Brasil
+2025-12-16 21:27:12,285 - INFO - Article already exists in database: Tragedia en la Costanera: un joven se metió al agua con cinco chicos y murió ahogado
+2025-12-16 21:27:12,286 - INFO - Article already exists in database: Quién era Matías Di Paolo, el bombero que murió atropellado cuando apagaba un incendio en El Palomar
+2025-12-16 21:27:12,286 - INFO - Article already exists in database: Mar del Plata: un motociclista voló por el aire tras ser atropellado por un auto que cruzó el semáforo en rojo
+2025-12-16 21:27:12,286 - INFO - Article already exists in database: En vacaciones, Genios invita a los chicos a la Escuela de Monstruos
+2025-12-16 21:27:12,286 - INFO - Saved 23 new articles to database, 97 duplicates skipped
+2025-12-28 11:18:26,099 - INFO - Connected to PostgreSQL database
+2025-12-28 11:18:26,100 - INFO - Crawling la_nacion: https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+2025-12-28 11:18:26,878 - INFO - Found 100 articles from la_nacion
+2025-12-28 11:18:26,878 - INFO - Crawling clarin_politica: https://www.clarin.com/rss/politica/
+2025-12-28 11:18:26,997 - INFO - Found 10 articles from clarin_politica
+2025-12-28 11:18:26,997 - INFO - Crawling clarin_sociedad: https://www.clarin.com/rss/sociedad/
+2025-12-28 11:18:27,074 - INFO - Found 10 articles from clarin_sociedad
+2025-12-28 11:18:27,074 - INFO - Total articles crawled: 120
+2025-12-28 11:18:27,081 - INFO - Successfully inserted new article: Adiós al “cafecito” barato en Miami: histórico local cubano cierra tras pagar US$132 por una caja de huevos (ID: 190)
+2025-12-28 11:18:27,084 - INFO - Successfully inserted new article: SNAP en Florida: los alimentos que quedan excluidos del beneficio a partir del 1° de enero de 2026 (ID: 191)
+2025-12-28 11:18:27,086 - INFO - Successfully inserted new article: Actualización sobre la green card: qué cambia a partir del 26 de diciembre para los extranjeros con residencia legal en EE.UU. (ID: 192)
+2025-12-28 11:18:27,089 - INFO - Successfully inserted new article: ¿Adiós en la puerta de embarque? La lista de aeropuertos en California y Texas donde ya se puede entrar sin pasaje (ID: 193)
+2025-12-28 11:18:27,091 - INFO - Successfully inserted new article: Telekino 2408: cuáles son los premios del sorteo de este domingo 28 de diciembre (ID: 194)
+2025-12-28 11:18:27,094 - INFO - Successfully inserted new article: Resultados de la lotería Powerball y quién ganó este sábado 27 de diciembre: se reinicia el pozo en US$20 millones (ID: 195)
+2025-12-28 11:18:27,096 - INFO - Successfully inserted new article: Brigitte Bardot, una mujer que vivió grandes amores, pero también muchas desilusiones (ID: 196)
+2025-12-28 11:18:27,098 - INFO - Successfully inserted new article: Cuál es el pozo del Quini 6 para el sorteo de este domingo 28 de diciembre (ID: 197)
+2025-12-28 11:18:27,101 - INFO - Successfully inserted new article: Por qué se recomienda usar papel aluminio para los rieles de las ventanas (ID: 198)
+2025-12-28 11:18:27,103 - INFO - Successfully inserted new article: Dónde ver en directo online en la Argentina la Copa Africana de Naciones 2025 (ID: 199)
+2025-12-28 11:18:27,106 - INFO - Successfully inserted new article: Avance: el grupo brasileño AMaggi, un gigante del agro, renueva un plan con Los Grobo Agropecuaria (ID: 200)
+2025-12-28 11:18:27,108 - INFO - Successfully inserted new article: Dólar hoy, dólar blue hoy: a cuánto cotiza este domingo 28 de diciembre (ID: 201)
+2025-12-28 11:18:27,110 - INFO - Successfully inserted new article: Revolucionario: sembraron maíz en Santa Cruz y hay fuerte expectativa por una ventaja única (ID: 202)
+2025-12-28 11:18:27,112 - INFO - Successfully inserted new article: Así son las vacaciones de Morena Beltrán y Lucas Blondel en las playas paradisíacas de Uruguay (ID: 203)
+2025-12-28 11:18:27,115 - INFO - Successfully inserted new article: Brigitte Bardot, una reina de belleza indómita, salvaje y desafiante (ID: 204)
+2025-12-28 11:18:27,117 - INFO - Successfully inserted new article: Claves para comer rico y no engordar en las fiestas: “Es la mejor fórmula” (ID: 205)
+2025-12-28 11:18:27,119 - INFO - Successfully inserted new article: Costa de Marfil vs. Camerún: horario y cómo ver el partido por la Copa Africana de Naciones 2025 (ID: 206)
+2025-12-28 11:18:27,121 - INFO - Successfully inserted new article: Qué se sabe de la muerte de Brigitte Bardot (ID: 207)
+2025-12-28 11:18:27,124 - INFO - Successfully inserted new article: Las palabras que guiaron 2025: testimonios de diez expertos en la senda del bienestar (ID: 208)
+2025-12-28 11:18:27,126 - INFO - Successfully inserted new article: Bartolomé Castagnola, el heredero del polo (ID: 209)
+2025-12-28 11:18:27,129 - INFO - Successfully inserted new article: Horóscopo: cómo será tu semana del 28 de diciembre al 3 de enero de 2026 (ID: 210)
+2025-12-28 11:18:27,131 - INFO - Successfully inserted new article: Posbióticos: ¿qué son y por qué está cambiando la forma de entender la salud digestiva? (ID: 211)
+2025-12-28 11:18:27,133 - INFO - Successfully inserted new article: Murió Ricardo “Chiqui” Pereyra: el cantante de tango sufrió complicaciones luego de un accidente doméstico (ID: 212)
+2025-12-28 11:18:27,135 - INFO - Successfully inserted new article: Cómo sumar colágeno: así se hace la gelatina que ayuda a aumentarlo (ID: 213)
+2025-12-28 11:18:27,138 - INFO - Successfully inserted new article: Documentos válidos y qué hacer si el ICE te detiene en una parada de auto si viajas en fin de año en EE.UU. (ID: 214)
+2025-12-28 11:18:27,141 - INFO - Successfully inserted new article: A partir de 2026 en California: las leyes que cambian el salario, las propinas y los derechos laborales (ID: 215)
+2025-12-28 11:18:27,143 - INFO - Successfully inserted new article: La United Cup en Australia, el primer torneo de tenis de 2026, con Argentina como protagonista (ID: 216)
+2025-12-28 11:18:27,145 - INFO - Successfully inserted new article: Avanza el ICE: cómo son los “megacentros” de detención que EE.UU. planea abrir para acelerar la deportación de migrantes (ID: 217)
+2025-12-28 11:18:27,148 - INFO - Successfully inserted new article: “Optimismo brasileño, orgullo argentino”. Una encuesta revela el clima de dos socios del Mercosur y las perspectivas de 2026 (ID: 218)
+2025-12-28 11:18:27,150 - INFO - Successfully inserted new article: 2025, el año en el que Lali, Airbag y Duki rompieron todos los récords (ID: 219)
+2025-12-28 11:18:27,152 - INFO - Successfully inserted new article: El momento en el que un policía porteño abatió en el conurbano a una pareja de motochorros (ID: 220)
+2025-12-28 11:18:27,155 - INFO - Successfully inserted new article: Brigitte Bardot, en fotos: de ícono de la sensualidad en los 60 a pionera de la defensa de los animales (ID: 221)
+2025-12-28 11:18:27,158 - INFO - Successfully inserted new article: Tiene green card desde hace más de 20 años y fue detenido en un aeropuerto de Texas: “Encarcelado y no hice nada” (ID: 222)
+2025-12-28 11:18:27,160 - INFO - Successfully inserted new article: Fue monje, presidió la boda de Jennifer López y Ben Affleck y ahora es el podcaster más famoso del mundo (ID: 223)
+2025-12-28 11:18:27,162 - INFO - Successfully inserted new article: Murió Brigitte Bardot, legendaria actriz francesa (ID: 224)
+2025-12-28 11:18:27,165 - INFO - Successfully inserted new article: Cómo es posible llegar al Área 51 en Nevada, el lugar más secreto de Estados Unidos (ID: 225)
+2025-12-28 11:18:27,167 - INFO - Successfully inserted new article: Mastantuono, atrapado en la disyuntiva a la que lo llevó Xabi Alonso: de ponerlo bajo los focos al riesgo de quemarlo (ID: 226)
+2025-12-28 11:18:27,170 - INFO - Successfully inserted new article: Gustavo Costas firmó hasta 2028 en Racing, que se desprende de figuras y va en busca de otras (ID: 227)
+2025-12-28 11:18:27,172 - INFO - Successfully inserted new article: Un verano de libélulas: más allá de su fascinante anatomía, ¿pueden presagiar la llegada de una tormenta? (ID: 228)
+2025-12-28 11:18:27,175 - INFO - Successfully inserted new article: Claudio Tapia - Julio Grondona: el juego de las diferencias y la regla de oro que rompió Chiqui (ID: 229)
+2025-12-28 11:18:27,177 - INFO - Successfully inserted new article: La playa argentina donde se pueden ver delfines en esta época del año (ID: 230)
+2025-12-28 11:18:27,179 - INFO - Successfully inserted new article: Julián Romeo, ex presidente de Almagro: “Hoy en día no hay retorno de la relación del hincha de fútbol con la conducción de la AFA” (ID: 231)
+2025-12-28 11:18:27,181 - INFO - Successfully inserted new article: La pequeña ciudad de Texas que tendrá un centro de datos de US$440 millones (ID: 232)
+2025-12-28 11:18:27,184 - INFO - Successfully inserted new article: “Reina del bosque nativo”. Por qué una mariposa blanca y celeste fue declarada Monumento Natural Provincial (ID: 233)
+2025-12-28 11:18:27,186 - INFO - Successfully inserted new article: Inestabilidad, lluvias y ráfagas de viento: así estará el clima este domingo, según las previsiones del SMN (ID: 234)
+2025-12-28 11:18:27,189 - INFO - Successfully inserted new article: Colesterol: cuáles son los riesgos de tener el LDL alto y cómo controlarse (ID: 235)
+2025-12-28 11:18:27,191 - INFO - Successfully inserted new article: Es latino en USA y revela la mejor tienda para conseguir tenis de marca a buen precio (ID: 236)
+2025-12-28 11:18:27,194 - INFO - Successfully inserted new article: Economistas prevén una inflación de 2,5% en diciembre y creen que no se cumpliría la meta de 10% en 2026 (ID: 237)
+2025-12-28 11:18:27,196 - INFO - Successfully inserted new article: Efemérides del 28 de diciembre: ¿qué pasó un día como hoy? (ID: 238)
+2025-12-28 11:18:27,199 - INFO - Successfully inserted new article: Esta es la razón por la que el clima frío provoca más hambre y cómo evitar comer de más (ID: 239)
+2025-12-28 11:18:27,201 - INFO - Successfully inserted new article: Cómo será el nuevo servicio de taxis acuáticos sin costo en Miami Beach: rutas, horario e inauguración (ID: 240)
+2025-12-28 11:18:27,203 - INFO - Successfully inserted new article: Alta Fidelidad. Pollock en la catedral: notas para un funeral pop (ID: 241)
+2025-12-28 11:18:27,205 - INFO - Successfully inserted new article: Preocupante aumento del consumo de drogas entre estudiantes de nivel medio (ID: 242)
+2025-12-28 11:18:27,208 - INFO - Successfully inserted new article: Por qué California demandó a El Cajón por compartir información de matrículas y qué pasará con los conductores migrantes (ID: 243)
+2025-12-28 11:18:27,210 - INFO - Successfully inserted new article: El 2026 de la Corte Suprema: la mira puesta en los casos de corrupción, se resuelve una causa contra Jorge Macri y preocupan las vacantes (ID: 244)
+2025-12-28 11:18:27,212 - INFO - Successfully inserted new article: Cuándo un control policial puede retenerte el auto y por qué (ID: 245)
+2025-12-28 11:18:27,214 - INFO - Successfully inserted new article: El dato que tenés que saber sobre el consumo de nafta en el verano (ID: 246)
+2025-12-28 11:18:27,216 - INFO - Successfully inserted new article: La costumbre que tenés que evitar cuando manejás (ID: 247)
+2025-12-28 11:18:27,219 - INFO - Successfully inserted new article: Hizo la primera infracción por exceso de velocidad del mundo y terminó creando una empresa que factura millones (ID: 248)
+2025-12-28 11:18:27,221 - INFO - Successfully inserted new article: Cuál es la presión de neumáticos para evitar sorpresas en la ruta (ID: 249)
+2025-12-28 11:18:27,223 - INFO - Successfully inserted new article: Qué significa la señal de tránsito “DIP” (ID: 250)
+2025-12-28 11:18:27,225 - INFO - Successfully inserted new article: Compraron un Lamborghini a un precio que parecía chiste y se arrepintieron (ID: 251)
+2025-12-28 11:18:27,228 - INFO - Successfully inserted new article: Un accidente doméstico lo inspiró a crear uno de los negocios más rentables del mundo (ID: 252)
+2025-12-28 11:18:27,230 - INFO - Successfully inserted new article: Es argentino y los cartoneros lo inspiraron a crear su propio proyecto (ID: 253)
+2025-12-28 11:18:27,232 - INFO - Successfully inserted new article: Cómo se hizo la investigación de la cuenta que maneja fondos de la AFA: trabajo contrarreloj, presiones y miles de documentos (ID: 254)
+2025-12-28 11:18:27,234 - INFO - Successfully inserted new article: De productor teatral a los negocios del fútbol: Javier Faroni, el socio que gestiona millones de la AFA (ID: 255)
+2025-12-28 11:18:27,237 - INFO - Successfully inserted new article: La empresa que recolectó millones figuró entre los mayores deudores de la AFA en el último balance que presentó ante la IGJ (ID: 256)
+2025-12-28 11:18:27,239 - INFO - Successfully inserted new article: Investigación exclusiva: desde la cuenta que administra los fondos de la AFA en EE.UU. se desviaron al menos US$42 millones a sociedades fantasma (ID: 257)
+2025-12-28 11:18:27,241 - INFO - Successfully inserted new article: La riviera exclusiva que combina arte e historia y seduce a celebridades (ID: 258)
+2025-12-28 11:18:27,244 - INFO - Successfully inserted new article: ¿Qué se sabe de…? La separación de Alejandro Sanz, el orgullo del hijo de Madonna y el “pollo de la discordia” en la familia Beckham (ID: 259)
+2025-12-28 11:18:27,246 - INFO - Successfully inserted new article: La reacción de Beto Casella cuando Mirtha Legrand le preguntó por su supuesto romance con Edith Hermida (ID: 260)
+2025-12-28 11:18:27,248 - INFO - Successfully inserted new article: Un sismo de magnitud 6.0 sacudió a Perú en la noche del sábado (ID: 261)
+2025-12-28 11:18:27,250 - INFO - Successfully inserted new article: Mirtha Legrand le pidió perdón a Alejandro Fantino por un “comentario fuera de lugar” (ID: 262)
+2025-12-28 11:18:27,253 - INFO - Successfully inserted new article: Un conductor que manejaba borracho, atropelló y mató a un peatón en Santiago del Estero: “Pensé que era un caballo” (ID: 263)
+2025-12-28 11:18:27,256 - INFO - Successfully inserted new article: Se despertó a la madrugada por un ladrido y salvó una vida en medio de una feroz tormenta de nieve: “Estaba en una jaula congelada y aterrorizada” (ID: 264)
+2025-12-28 11:18:27,258 - INFO - Successfully inserted new article: ¿Podrá Milei cambiar la historia? (ID: 265)
+2025-12-28 11:18:27,260 - INFO - Successfully inserted new article: “Desprendimiento de asfalto”. Se reactivó Aeroparque luego de más de tres horas de vuelos suspendidos en un día marcado por el calor (ID: 266)
+2025-12-28 11:18:27,263 - INFO - Successfully inserted new article: Un tema tabú detrás de la primera victoria por goleada del Gobierno (ID: 267)
+2025-12-28 11:18:27,265 - INFO - Successfully inserted new article: Del Milei refundacional al Milei posibilista (ID: 268)
+2025-12-28 11:18:27,267 - INFO - Successfully inserted new article: Triste Navidad cubana: la Argentina contrafáctica (ID: 269)
+2025-12-28 11:18:27,270 - INFO - Successfully inserted new article: La Plata: una mujer murió de forma repentina mientras compraba en un hipermercado (ID: 270)
+2025-12-28 11:18:27,273 - INFO - Successfully inserted new article: Cartas de lectores: Deseo ciudadano, Volver a creer en la ley, Un bazo de sensatez (ID: 271)
+2025-12-28 11:18:27,276 - INFO - Successfully inserted new article: El arte como botín (ID: 272)
+2025-12-28 11:18:27,280 - INFO - Successfully inserted new article: El momento estelar del periodismo en la cumbre del cine (ID: 273)
+2025-12-28 11:18:27,282 - INFO - Successfully inserted new article: Perdón, Jesús (ID: 274)
+2025-12-28 11:18:27,284 - INFO - Successfully inserted new article: De Punta del Este a José Ignacio: cómo es la ruta gourmet de esta temporada (ID: 275)
+2025-12-28 11:18:27,287 - INFO - Successfully inserted new article: Las amigas y coleccionistas que transforman prendas de vestir en obras de arte únicas (ID: 276)
+2025-12-28 11:18:27,290 - INFO - Successfully inserted new article: El arte de la animación, entre el cine y el  juego (ID: 277)
+2025-12-28 11:18:27,292 - INFO - Successfully inserted new article: Roly Serrano: cómo sigue su recuperación, la nueva obra en Córdoba y el amor que lo salvó (ID: 278)
+2025-12-28 11:18:27,294 - INFO - Successfully inserted new article: Balance de un año vertiginoso para el mercado (ID: 279)
+2025-12-28 11:18:27,296 - INFO - Successfully inserted new article: Ida y vuelta (ID: 280)
+2025-12-28 11:18:27,298 - INFO - Successfully inserted new article: Uno por uno, los fondos que pueden invertir en tu empresa (ID: 281)
+2025-12-28 11:18:27,301 - INFO - Successfully inserted new article: Tasas municipales: Pilar es solo la punta del iceberg de los abusos que afectan a los consumidores (ID: 282)
+2025-12-28 11:18:27,303 - INFO - Successfully inserted new article: El vuelo del pelícano triste (ID: 283)
+2025-12-28 11:18:27,305 - INFO - Successfully inserted new article: La economía de la baja natalidad, una disrupción de la que se habla menos que de la IA (ID: 284)
+2025-12-28 11:18:27,308 - INFO - Successfully inserted new article: Las limitaciones de la banda cambiaria indexada y qué se puede aprender de Perú (ID: 285)
+2025-12-28 11:18:27,310 - INFO - Successfully inserted new article: Estas son las empresas en las que invierten hoy los fondos de riesgo en la Argentina (ID: 286)
+2025-12-28 11:18:27,312 - INFO - Successfully inserted new article: Diego Giacomini: “Milei se metió en un callejón sin salida” (ID: 287)
+2025-12-28 11:18:27,314 - INFO - Successfully inserted new article: Hay alerta amarilla por tormentas y calor intenso en la ciudad de Buenos Aires para este domingo 28 de diciembre (ID: 288)
+2025-12-28 11:18:27,317 - INFO - Successfully inserted new article: El año de América Latina en imágenes (ID: 289)
+2025-12-28 11:18:27,319 - INFO - Successfully inserted new article: Javier Milei y sus medidas, EN VIVO: todas las novedades del Gobierno, minuto a minuto (ID: 290)
+2025-12-28 11:18:27,322 - INFO - Successfully inserted new article: Javier Milei, Donald Trump, Juan Grabois, la irrupción del pastor y el insólito debate K (ID: 291)
+2025-12-28 11:18:27,325 - INFO - Successfully inserted new article: Últimas encuestas del 2025: el 58% dice que la situación está mal, pero repuntan las expectativas y la imagen de Milei (ID: 292)
+2025-12-28 11:18:27,327 - INFO - Successfully inserted new article: Nuevas encuestas: la oposición sigue sin líder y con el lastre de Alberto y Cristina (ID: 293)
+2025-12-28 11:18:27,329 - INFO - Successfully inserted new article: Tras el Presupuesto, el Congreso cierra las puertas hasta febrero para retomar con las reformas laboral y penal (ID: 294)
+2025-12-28 11:18:27,331 - INFO - Successfully inserted new article: La familia del gendarme Nahuel Gallo le reclama al kirchnerismo que Cristina le pida su libertad a Maduro (ID: 295)
+2025-12-28 11:18:27,334 - INFO - Successfully inserted new article: Trabajo infantil, narcos y proxenetas: las propuestas más polémicas del libro que Javier Milei les regaló a sus ministros (ID: 296)
+2025-12-28 11:18:27,336 - INFO - Successfully inserted new article: "Argentina va a pagar": Javier Milei confirmó que asumirá los vencimientos de deuda de enero (ID: 297)
+2025-12-28 11:18:27,339 - INFO - Successfully inserted new article: Mauricio Macri celebró el acuerdo para lograr el Presupuesto y destacó "el compromiso y el trabajo" del bloque en el Senado (ID: 298)
+2025-12-28 11:18:27,342 - INFO - Successfully inserted new article: Javier Milei definió como "un hito histórico" a la aprobación que dio el Senado a la Ley de Presupuesto (ID: 299)
+2025-12-28 11:18:27,344 - INFO - Successfully inserted new article: Alerta amarilla por calor extremo en el AMBA: se viene una máxima de 38 grados en la despedida del año (ID: 300)
+2025-12-28 11:18:27,346 - INFO - Successfully inserted new article: Avanza la "supergripe" H3N2 en Argentina y aceleran un plan para frenarla a tiempo en una fecha clave (ID: 301)
+2025-12-28 11:18:27,348 - INFO - Successfully inserted new article: Ni Once, Shein o Aliexpress: cómo es el fenómeno de los galpones de productos importados en el Conurbano (ID: 302)
+2025-12-28 11:18:27,351 - INFO - Successfully inserted new article: Choque y muerte en Punta del Este: el dolor de la familia del motociclista y los tres pedidos que harán por la conductora argentina (ID: 303)
+2025-12-28 11:18:27,353 - INFO - Successfully inserted new article: Tragedia en la ruta 3: un matrimonio murió en un choque frontal entre dos camionetas (ID: 304)
+2025-12-28 11:18:27,355 - INFO - Successfully inserted new article: Más de una docena de vuelos afectados por demoras y desvíos en Aeroparque: se rajó un sector del pavimento de una pista (ID: 305)
+2025-12-28 11:18:27,357 - INFO - Successfully inserted new article: Conmoción en Chaco: internaron a una beba que ingirió cocaína de manera accidental (ID: 306)
+2025-12-28 11:18:27,360 - INFO - Successfully inserted new article: Alerta amarilla por calor extremo en el AMBA el fin de semana: cómo estará el clima para los festejos de Fin de Año (ID: 307)
+2025-12-28 11:18:27,363 - INFO - Successfully inserted new article: Pasó de comer cuatro hamburguesas por día a vender un millón por mes y revela su fórmula: "A mí me dio resultado" (ID: 308)
+2025-12-28 11:18:27,366 - INFO - Successfully inserted new article: Comenzó el éxodo de argentinos a las playas de Chile, con una advertencia sobre la seguridad de los turistas (ID: 309)
+2025-12-28 11:18:27,366 - INFO - Saved 120 new articles to database, 0 duplicates skipped
